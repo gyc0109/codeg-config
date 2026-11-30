@@ -25,10 +25,6 @@ custom_providers:
   base_url: http://127.0.0.1:8899/v1
   api_key: local
   model: glm-5.3-flash
-- name: OCG HungerG Free
-  base_url: http://127.0.0.1:8899/v1
-  api_key: local
-  model: hungerg-free
 - name: OCG Hy3
   base_url: http://127.0.0.1:8899/v1
   api_key: local
@@ -37,10 +33,6 @@ custom_providers:
   base_url: http://127.0.0.1:8899/v1
   api_key: local
   model: hy4
-- name: OCG hy4-flash-free
-  base_url: http://127.0.0.1:8899/v1
-  api_key: local
-  model: hy4-flash-free
 - name: OCG Hy4 preview
   base_url: http://127.0.0.1:8899/v1
   api_key: local
@@ -49,10 +41,6 @@ custom_providers:
   base_url: http://127.0.0.1:8899/v1
   api_key: local
   model: iceman-contributor-free
-- name: OCG Kimi K2.7 Code
-  base_url: http://127.0.0.1:8899/v1
-  api_key: local
-  model: kimi-k2.7-code
 - name: OCG Kimi K3
   base_url: http://127.0.0.1:8899/v1
   api_key: local
@@ -97,10 +85,14 @@ custom_providers:
   base_url: http://127.0.0.1:8899/v1
   api_key: local
   model: qwen4-max
-- name: OCG step-5-preview
+- name: OCG hy4-flash
   base_url: http://127.0.0.1:8899/v1
   api_key: local
-  model: step-5-preview
+  model: hy4-flash
+- name: OCG step-5
+  base_url: http://127.0.0.1:8899/v1
+  api_key: local
+  model: step-5
 - name: CCG MiniMax M2.5
   base_url: https://api.commandcode.ai/provider/v1
   api_key: ${COMMANDCODE_API_KEY}
@@ -281,10 +273,6 @@ custom_providers:
   base_url: https://api.commandcode.ai/provider/v1
   api_key: ${COMMANDCODE_API_KEY}
   model: stepfun/Step-3.7-Flash
-- name: CCG Step 5 Preview
-  base_url: https://api.commandcode.ai/provider/v1
-  api_key: ${COMMANDCODE_API_KEY}
-  model: stepfun/Step-5-Preview
 - name: CCG Tencent Hy3
   base_url: https://api.commandcode.ai/provider/v1
   api_key: ${COMMANDCODE_API_KEY}
@@ -345,6 +333,10 @@ custom_providers:
   base_url: https://api.commandcode.ai/provider/v1
   api_key: ${COMMANDCODE_API_KEY}
   model: zai-org/GLM-5.3
+- name: CCG Step 5
+  base_url: https://api.commandcode.ai/provider/v1
+  api_key: ${COMMANDCODE_API_KEY}
+  model: stepfun/Step-5
 - name: DS deepseek-flash
   base_url: http://127.0.0.1:8896/v1
   api_key: local
@@ -409,3 +401,11 @@ custom_providers:
   base_url: http://127.0.0.1:8897/v1
   api_key: local
   model: glm-5-3-flash-260828
+plugins:
+  enabled:
+  - qqbot
+  - weixin
+  disabled: []
+_default_plugins_installed:
+- qqbot
+- weixin

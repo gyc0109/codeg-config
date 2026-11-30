@@ -26,26 +26,17 @@ llm-pi-ai:
         - id: ocg/glm-5.3-flash
           name: OCG glm-5.3-flash
           contextWindow: 1000000
-        - id: ocg/hungerg-free
-          name: OCG hungerg-free
-          contextWindow: 1000000
         - id: ocg/hy3
           name: OCG hy3
           contextWindow: 256000
         - id: ocg/hy4
           name: OCG hy4
           contextWindow: 1048576
-        - id: ocg/hy4-flash-free
-          name: OCG hy4-flash-free
-          contextWindow: 262144
         - id: ocg/hy4-preview
           name: OCG hy4-preview
           contextWindow: 1024000
         - id: ocg/iceman-contributor-free
           name: OCG iceman-contributor-free
-          contextWindow: 262144
-        - id: ocg/kimi-k2.7-code
-          name: OCG kimi-k2.7-code
           contextWindow: 262144
         - id: ocg/kimi-k3
           name: OCG kimi-k3
@@ -80,8 +71,11 @@ llm-pi-ai:
         - id: ocg/qwen4-max
           name: OCG qwen4-max
           contextWindow: 262144
-        - id: ocg/step-5-preview
-          name: OCG step-5-preview
+        - id: ocg/hy4-flash
+          name: OCG hy4-flash
+          contextWindow: 262144
+        - id: ocg/step-5
+          name: OCG step-5
           contextWindow: 262144
     ccg:
       displayName: Command Code GOAT
@@ -224,9 +218,6 @@ llm-pi-ai:
         - id: ccg/stepfun/Step-3.7-Flash
           name: CCG stepfun/Step-3.7-Flash
           contextWindow: 256000
-        - id: ccg/stepfun/Step-5-Preview
-          name: CCG stepfun/Step-5-Preview
-          contextWindow: 1000000
         - id: ccg/tencent/hy3-paid
           name: CCG tencent/hy3-paid
           contextWindow: 262144
@@ -271,6 +262,9 @@ llm-pi-ai:
           contextWindow: 1000000
         - id: ccg/zai-org/GLM-5.3
           name: CCG zai-org/GLM-5.3
+          contextWindow: 1000000
+        - id: ccg/stepfun/Step-5
+          name: CCG stepfun/Step-5
           contextWindow: 1000000
     ds:
       displayName: DeepSeek Official

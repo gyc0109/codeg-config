@@ -8,13 +8,10 @@
         "ocg/gemini-4-argon": {},
         "ocg/glm-5.3": {},
         "ocg/glm-5.3-flash": {},
-        "ocg/hungerg-free": {},
         "ocg/hy3": {},
         "ocg/hy4": {},
-        "ocg/hy4-flash-free": {},
         "ocg/hy4-preview": {},
         "ocg/iceman-contributor-free": {},
-        "ocg/kimi-k2.7-code": {},
         "ocg/kimi-k3": {},
         "ocg/kimi-k3.1-pro": {},
         "ocg/longcat-2.5": {},
@@ -26,7 +23,8 @@
         "ocg/qwen3.8-flash": {},
         "ocg/qwen3.8-max": {},
         "ocg/qwen4-max": {},
-        "ocg/step-5-preview": {},
+        "ocg/hy4-flash": {},
+        "ocg/step-5": {},
         "ccg/MiniMaxAI/MiniMax-M2.5": {},
         "ccg/MiniMaxAI/MiniMax-M3": {},
         "ccg/Qwen/Qwen3.6-Plus": {},
@@ -72,7 +70,6 @@
         "ccg/ornith/ornith-1.5-122b": {},
         "ccg/stealth/glyph-cluster:free": {},
         "ccg/stepfun/Step-3.7-Flash": {},
-        "ccg/stepfun/Step-5-Preview": {},
         "ccg/tencent/hy3-paid": {},
         "ccg/tencent/hy4-flash": {},
         "ccg/tencent/hy4-preview": {},
@@ -88,6 +85,7 @@
         "ccg/zai-org/GLM-5.2": {},
         "ccg/zai-org/GLM-5.2-Fast": {},
         "ccg/zai-org/GLM-5.3": {},
+        "ccg/stepfun/Step-5": {},
         "ds/deepseek-flash": {},
         "ds/deepseek-v4-pro": {},
         "ark/deepseek-v4-1-flash-260910": {},
@@ -113,13 +111,10 @@
           "ocg/gemini-4-argon",
           "ocg/glm-5.3",
           "ocg/glm-5.3-flash",
-          "ocg/hungerg-free",
           "ocg/hy3",
           "ocg/hy4",
-          "ocg/hy4-flash-free",
           "ocg/hy4-preview",
           "ocg/iceman-contributor-free",
-          "ocg/kimi-k2.7-code",
           "ocg/kimi-k3",
           "ocg/kimi-k3.1-pro",
           "ocg/longcat-2.5",
@@ -131,7 +126,8 @@
           "ocg/qwen3.8-flash",
           "ocg/qwen3.8-max",
           "ocg/qwen4-max",
-          "ocg/step-5-preview",
+          "ocg/hy4-flash",
+          "ocg/step-5",
           "ccg/MiniMaxAI/MiniMax-M2.5",
           "ccg/MiniMaxAI/MiniMax-M3",
           "ccg/Qwen/Qwen3.6-Plus",
@@ -177,7 +173,6 @@
           "ccg/ornith/ornith-1.5-122b",
           "ccg/stealth/glyph-cluster:free",
           "ccg/stepfun/Step-3.7-Flash",
-          "ccg/stepfun/Step-5-Preview",
           "ccg/tencent/hy3-paid",
           "ccg/tencent/hy4-flash",
           "ccg/tencent/hy4-preview",
@@ -193,6 +188,7 @@
           "ccg/zai-org/GLM-5.2",
           "ccg/zai-org/GLM-5.2-Fast",
           "ccg/zai-org/GLM-5.3",
+          "ccg/stepfun/Step-5",
           "ds/deepseek-flash",
           "ds/deepseek-v4-pro",
           "ark/deepseek-v4-1-flash-260910",
@@ -240,9 +236,16 @@
   "meta": {
     "migrations": {
       "modelPolicyAllowlist": true,
-      "utilityModelSeparation": true
+      "utilityModelSeparation": true,
+      "webhookListeners": {
+        "telegram": [],
+        "feishu": [],
+        "nextcloud-talk": []
+      },
+      "skillWorkshopPlugin": true,
+      "skillLibraryToolSplit": true
     },
-    "lastTouchedVersion": "2026.9.9"
+    "lastTouchedVersion": "2026.11.11"
   },
   "gateway": {
     "mode": "local",
@@ -331,18 +334,6 @@
             "maxTokens": 131072
           },
           {
-            "id": "hungerg-free",
-            "name": "OCG HungerG Free",
-            "api": "openai-completions",
-            "reasoning": true,
-            "input": [
-              "text",
-              "image"
-            ],
-            "contextWindow": 1000000,
-            "maxTokens": 65536
-          },
-          {
             "id": "hy3",
             "name": "OCG Hy3",
             "api": "openai-completions",
@@ -367,18 +358,6 @@
             "maxTokens": 65536
           },
           {
-            "id": "hy4-flash-free",
-            "name": "OCG hy4-flash-free",
-            "api": "openai-completions",
-            "reasoning": true,
-            "input": [
-              "text",
-              "image"
-            ],
-            "contextWindow": 262144,
-            "maxTokens": 131072
-          },
-          {
             "id": "hy4-preview",
             "name": "OCG Hy4 preview",
             "api": "openai-completions",
@@ -401,18 +380,6 @@
             ],
             "contextWindow": 262144,
             "maxTokens": 131072
-          },
-          {
-            "id": "kimi-k2.7-code",
-            "name": "OCG Kimi K2.7 Code",
-            "api": "openai-completions",
-            "reasoning": true,
-            "input": [
-              "text",
-              "image"
-            ],
-            "contextWindow": 262144,
-            "maxTokens": 262144
           },
           {
             "id": "kimi-k3",
@@ -547,8 +514,20 @@
             "maxTokens": 131072
           },
           {
-            "id": "step-5-preview",
-            "name": "OCG step-5-preview",
+            "id": "hy4-flash",
+            "name": "OCG hy4-flash",
+            "api": "openai-completions",
+            "reasoning": true,
+            "input": [
+              "text",
+              "image"
+            ],
+            "contextWindow": 262144,
+            "maxTokens": 131072
+          },
+          {
+            "id": "step-5",
+            "name": "OCG step-5",
             "api": "openai-completions",
             "reasoning": true,
             "input": [
@@ -1106,18 +1085,6 @@
             "maxTokens": 131072
           },
           {
-            "id": "stepfun/Step-5-Preview",
-            "name": "CCG Step 5 Preview",
-            "api": "openai-completions",
-            "reasoning": true,
-            "input": [
-              "text",
-              "image"
-            ],
-            "contextWindow": 1000000,
-            "maxTokens": 131072
-          },
-          {
             "id": "tencent/hy3-paid",
             "name": "CCG Tencent Hy3",
             "api": "openai-completions",
@@ -1288,6 +1255,18 @@
           {
             "id": "zai-org/GLM-5.3",
             "name": "CCG GLM-5.3",
+            "api": "openai-completions",
+            "reasoning": true,
+            "input": [
+              "text",
+              "image"
+            ],
+            "contextWindow": 1000000,
+            "maxTokens": 131072
+          },
+          {
+            "id": "stepfun/Step-5",
+            "name": "CCG Step 5",
             "api": "openai-completions",
             "reasoning": true,
             "input": [
@@ -1507,8 +1486,8 @@
     }
   },
   "wizard": {
-    "lastRunAt": "2026-10-10T02:43:37.415Z",
-    "lastRunVersion": "2026.9.9",
+    "lastRunAt": "2026-11-28T09:47:29.954Z",
+    "lastRunVersion": "2026.11.11",
     "lastRunCommand": "doctor",
     "lastRunMode": "local"
   },

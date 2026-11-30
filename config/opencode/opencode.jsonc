@@ -45,12 +45,6 @@
           "contextWindow": 1000000,
           "maxTokens": 131072
         },
-        "hungerg-free": {
-          "name": "OCG HungerG Free",
-          "id": "hungerg-free",
-          "contextWindow": 1000000,
-          "maxTokens": 65536
-        },
         "hy3": {
           "name": "OCG Hy3",
           "id": "hy3",
@@ -63,12 +57,6 @@
           "contextWindow": 1048576,
           "maxTokens": 65536
         },
-        "hy4-flash-free": {
-          "name": "OCG hy4-flash-free",
-          "id": "hy4-flash-free",
-          "contextWindow": 262144,
-          "maxTokens": 131072
-        },
         "hy4-preview": {
           "name": "OCG Hy4 preview",
           "id": "hy4-preview",
@@ -80,12 +68,6 @@
           "id": "iceman-contributor-free",
           "contextWindow": 262144,
           "maxTokens": 131072
-        },
-        "kimi-k2.7-code": {
-          "name": "OCG Kimi K2.7 Code",
-          "id": "kimi-k2.7-code",
-          "contextWindow": 262144,
-          "maxTokens": 262144
         },
         "kimi-k3": {
           "name": "OCG Kimi K3",
@@ -153,9 +135,15 @@
           "contextWindow": 262144,
           "maxTokens": 131072
         },
-        "step-5-preview": {
-          "name": "OCG step-5-preview",
-          "id": "step-5-preview",
+        "hy4-flash": {
+          "name": "OCG hy4-flash",
+          "id": "hy4-flash",
+          "contextWindow": 262144,
+          "maxTokens": 131072
+        },
+        "step-5": {
+          "name": "OCG step-5",
+          "id": "step-5",
           "contextWindow": 262144,
           "maxTokens": 131072
         }
@@ -439,12 +427,6 @@
           "contextWindow": 256000,
           "maxTokens": 131072
         },
-        "stepfun/Step-5-Preview": {
-          "name": "CCG Step 5 Preview",
-          "id": "stepfun/Step-5-Preview",
-          "contextWindow": 1000000,
-          "maxTokens": 131072
-        },
         "tencent/hy3-paid": {
           "name": "CCG Tencent Hy3",
           "id": "tencent/hy3-paid",
@@ -532,6 +514,12 @@
         "zai-org/GLM-5.3": {
           "name": "CCG GLM-5.3",
           "id": "zai-org/GLM-5.3",
+          "contextWindow": 1000000,
+          "maxTokens": 131072
+        },
+        "stepfun/Step-5": {
+          "name": "CCG Step 5",
+          "id": "stepfun/Step-5",
           "contextWindow": 1000000,
           "maxTokens": 131072
         }

@@ -61,16 +61,6 @@
       "supportsImages": true
     },
     {
-      "id": "ocg/hungerg-free",
-      "name": "OCG HungerG Free",
-      "url": "http://127.0.0.1:4000/v1",
-      "apiKey": "local",
-      "maxInputTokens": 1000000,
-      "maxOutputTokens": 65536,
-      "supportsReasoning": true,
-      "supportsImages": true
-    },
-    {
       "id": "ocg/hy3",
       "name": "OCG Hy3",
       "url": "http://127.0.0.1:4000/v1",
@@ -91,16 +81,6 @@
       "supportsImages": true
     },
     {
-      "id": "ocg/hy4-flash-free",
-      "name": "OCG hy4-flash-free",
-      "url": "http://127.0.0.1:4000/v1",
-      "apiKey": "local",
-      "maxInputTokens": 262144,
-      "maxOutputTokens": 131072,
-      "supportsReasoning": true,
-      "supportsImages": true
-    },
-    {
       "id": "ocg/hy4-preview",
       "name": "OCG Hy4 preview",
       "url": "http://127.0.0.1:4000/v1",
@@ -117,16 +97,6 @@
       "apiKey": "local",
       "maxInputTokens": 262144,
       "maxOutputTokens": 131072,
-      "supportsReasoning": true,
-      "supportsImages": true
-    },
-    {
-      "id": "ocg/kimi-k2.7-code",
-      "name": "OCG Kimi K2.7 Code",
-      "url": "http://127.0.0.1:4000/v1",
-      "apiKey": "local",
-      "maxInputTokens": 262144,
-      "maxOutputTokens": 262144,
       "supportsReasoning": true,
       "supportsImages": true
     },
@@ -241,8 +211,18 @@
       "supportsImages": true
     },
     {
-      "id": "ocg/step-5-preview",
-      "name": "OCG step-5-preview",
+      "id": "ocg/hy4-flash",
+      "name": "OCG hy4-flash",
+      "url": "http://127.0.0.1:4000/v1",
+      "apiKey": "local",
+      "maxInputTokens": 262144,
+      "maxOutputTokens": 131072,
+      "supportsReasoning": true,
+      "supportsImages": true
+    },
+    {
+      "id": "ocg/step-5",
+      "name": "OCG step-5",
       "url": "http://127.0.0.1:4000/v1",
       "apiKey": "local",
       "maxInputTokens": 262144,
@@ -701,16 +681,6 @@
       "supportsImages": true
     },
     {
-      "id": "ccg/stepfun/Step-5-Preview",
-      "name": "CCG Step 5 Preview",
-      "url": "http://127.0.0.1:4000/v1",
-      "apiKey": "local",
-      "maxInputTokens": 1000000,
-      "maxOutputTokens": 131072,
-      "supportsReasoning": true,
-      "supportsImages": true
-    },
-    {
       "id": "ccg/tencent/hy3-paid",
       "name": "CCG Tencent Hy3",
       "url": "http://127.0.0.1:4000/v1",
@@ -853,6 +823,16 @@
     {
       "id": "ccg/zai-org/GLM-5.3",
       "name": "CCG GLM-5.3",
+      "url": "http://127.0.0.1:4000/v1",
+      "apiKey": "local",
+      "maxInputTokens": 1000000,
+      "maxOutputTokens": 131072,
+      "supportsReasoning": true,
+      "supportsImages": true
+    },
+    {
+      "id": "ccg/stepfun/Step-5",
+      "name": "CCG Step 5",
       "url": "http://127.0.0.1:4000/v1",
       "apiKey": "local",
       "maxInputTokens": 1000000,
@@ -1028,13 +1008,10 @@
     "ocg/gemini-4-argon",
     "ocg/glm-5.3",
     "ocg/glm-5.3-flash",
-    "ocg/hungerg-free",
     "ocg/hy3",
     "ocg/hy4",
-    "ocg/hy4-flash-free",
     "ocg/hy4-preview",
     "ocg/iceman-contributor-free",
-    "ocg/kimi-k2.7-code",
     "ocg/kimi-k3",
     "ocg/kimi-k3.1-pro",
     "ocg/longcat-2.5",
@@ -1046,7 +1023,8 @@
     "ocg/qwen3.8-flash",
     "ocg/qwen3.8-max",
     "ocg/qwen4-max",
-    "ocg/step-5-preview",
+    "ocg/hy4-flash",
+    "ocg/step-5",
     "ccg/MiniMaxAI/MiniMax-M2.5",
     "ccg/MiniMaxAI/MiniMax-M3",
     "ccg/Qwen/Qwen3.6-Plus",
@@ -1092,7 +1070,6 @@
     "ccg/ornith/ornith-1.5-122b",
     "ccg/stealth/glyph-cluster:free",
     "ccg/stepfun/Step-3.7-Flash",
-    "ccg/stepfun/Step-5-Preview",
     "ccg/tencent/hy3-paid",
     "ccg/tencent/hy4-flash",
     "ccg/tencent/hy4-preview",
@@ -1108,6 +1085,7 @@
     "ccg/zai-org/GLM-5.2",
     "ccg/zai-org/GLM-5.2-Fast",
     "ccg/zai-org/GLM-5.3",
+    "ccg/stepfun/Step-5",
     "ds/deepseek-flash",
     "ds/deepseek-v4-pro",
     "ark/deepseek-v4-1-flash-260910",

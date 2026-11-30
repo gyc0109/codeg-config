@@ -33,6 +33,9 @@ model_list:
 
 
 
+
+
+
 - model_name: ocg/beam-free
   litellm_params:
     model: openai/beam-free
@@ -122,14 +125,6 @@ model_list:
     additional_drop_params: *id001
   model_info:
     id: ocg/grok-4.7
-- model_name: ocg/hungerg-free
-  litellm_params:
-    model: openai/hungerg-free
-    api_base: http://127.0.0.1:8899/v1
-    api_key: local
-    additional_drop_params: *id001
-  model_info:
-    id: ocg/hungerg-free
 - model_name: ocg/hy3
   litellm_params:
     model: openai/hy3
@@ -146,14 +141,14 @@ model_list:
     additional_drop_params: *id001
   model_info:
     id: ocg/hy4
-- model_name: ocg/hy4-flash-free
+- model_name: ocg/hy4-flash
   litellm_params:
-    model: openai/hy4-flash-free
+    model: openai/hy4-flash
     api_base: http://127.0.0.1:8899/v1
     api_key: local
     additional_drop_params: *id001
   model_info:
-    id: ocg/hy4-flash-free
+    id: ocg/hy4-flash
 - model_name: ocg/hy4-preview
   litellm_params:
     model: openai/hy4-preview
@@ -170,14 +165,6 @@ model_list:
     additional_drop_params: *id001
   model_info:
     id: ocg/iceman-contributor-free
-- model_name: ocg/kimi-k2.7-code
-  litellm_params:
-    model: openai/kimi-k2.7-code
-    api_base: http://127.0.0.1:8899/v1
-    api_key: local
-    additional_drop_params: *id001
-  model_info:
-    id: ocg/kimi-k2.7-code
 - model_name: ocg/kimi-k3
   litellm_params:
     model: openai/kimi-k3
@@ -282,14 +269,14 @@ model_list:
     additional_drop_params: *id001
   model_info:
     id: ocg/qwen4-max
-- model_name: ocg/step-5-preview
+- model_name: ocg/step-5
   litellm_params:
-    model: openai/step-5-preview
+    model: openai/step-5
     api_base: http://127.0.0.1:8899/v1
     api_key: local
     additional_drop_params: *id001
   model_info:
-    id: ocg/step-5-preview
+    id: ocg/step-5
 - model_name: ccg/MiniMaxAI/MiniMax-M2.5
   litellm_params:
     model: openai/MiniMaxAI/MiniMax-M2.5
@@ -650,14 +637,14 @@ model_list:
     additional_drop_params: *id001
   model_info:
     id: ccg/stepfun/Step-3.7-Flash
-- model_name: ccg/stepfun/Step-5-Preview
+- model_name: ccg/stepfun/Step-5
   litellm_params:
-    model: openai/stepfun/Step-5-Preview
+    model: openai/stepfun/Step-5
     api_base: https://api.commandcode.ai/provider/v1
     api_key: ${COMMANDCODE_API_KEY}
     additional_drop_params: *id001
   model_info:
-    id: ccg/stepfun/Step-5-Preview
+    id: ccg/stepfun/Step-5
 - model_name: ccg/tencent/hy3-paid
   litellm_params:
     model: openai/tencent/hy3-paid

@@ -127,26 +127,6 @@
           }
         },
         {
-          "id": "hungerg-free",
-          "name": "OCG HungerG Free",
-          "provider": "ocg",
-          "baseUrl": "http://127.0.0.1:8899/v1",
-          "api": "openai-completions",
-          "reasoning": true,
-          "input": [
-            "text",
-            "image"
-          ],
-          "contextWindow": 1000000,
-          "maxTokens": 65536,
-          "cost": {
-            "input": 0,
-            "output": 0,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          }
-        },
-        {
           "id": "hy3",
           "name": "OCG Hy3",
           "provider": "ocg",
@@ -187,26 +167,6 @@
           }
         },
         {
-          "id": "hy4-flash-free",
-          "name": "OCG hy4-flash-free",
-          "provider": "ocg",
-          "baseUrl": "http://127.0.0.1:8899/v1",
-          "api": "openai-completions",
-          "reasoning": true,
-          "input": [
-            "text",
-            "image"
-          ],
-          "contextWindow": 262144,
-          "maxTokens": 131072,
-          "cost": {
-            "input": 0,
-            "output": 0,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          }
-        },
-        {
           "id": "hy4-preview",
           "name": "OCG Hy4 preview",
           "provider": "ocg",
@@ -239,26 +199,6 @@
           ],
           "contextWindow": 262144,
           "maxTokens": 131072,
-          "cost": {
-            "input": 0,
-            "output": 0,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          }
-        },
-        {
-          "id": "kimi-k2.7-code",
-          "name": "OCG Kimi K2.7 Code",
-          "provider": "ocg",
-          "baseUrl": "http://127.0.0.1:8899/v1",
-          "api": "openai-completions",
-          "reasoning": true,
-          "input": [
-            "text",
-            "image"
-          ],
-          "contextWindow": 262144,
-          "maxTokens": 262144,
           "cost": {
             "input": 0,
             "output": 0,
@@ -487,8 +427,28 @@
           }
         },
         {
-          "id": "step-5-preview",
-          "name": "OCG step-5-preview",
+          "id": "hy4-flash",
+          "name": "OCG hy4-flash",
+          "provider": "ocg",
+          "baseUrl": "http://127.0.0.1:8899/v1",
+          "api": "openai-completions",
+          "reasoning": true,
+          "input": [
+            "text",
+            "image"
+          ],
+          "contextWindow": 262144,
+          "maxTokens": 131072,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          }
+        },
+        {
+          "id": "step-5",
+          "name": "OCG step-5",
           "provider": "ocg",
           "baseUrl": "http://127.0.0.1:8899/v1",
           "api": "openai-completions",
@@ -1415,26 +1375,6 @@
           }
         },
         {
-          "id": "stepfun/Step-5-Preview",
-          "name": "CCG Step 5 Preview",
-          "provider": "ccg",
-          "baseUrl": "https://api.commandcode.ai/provider/v1",
-          "api": "openai-completions",
-          "reasoning": true,
-          "input": [
-            "text",
-            "image"
-          ],
-          "contextWindow": 1000000,
-          "maxTokens": 131072,
-          "cost": {
-            "input": 0,
-            "output": 0,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          }
-        },
-        {
           "id": "tencent/hy3-paid",
           "name": "CCG Tencent Hy3",
           "provider": "ccg",
@@ -1717,6 +1657,26 @@
         {
           "id": "zai-org/GLM-5.3",
           "name": "CCG GLM-5.3",
+          "provider": "ccg",
+          "baseUrl": "https://api.commandcode.ai/provider/v1",
+          "api": "openai-completions",
+          "reasoning": true,
+          "input": [
+            "text",
+            "image"
+          ],
+          "contextWindow": 1000000,
+          "maxTokens": 131072,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          }
+        },
+        {
+          "id": "stepfun/Step-5",
+          "name": "CCG Step 5",
           "provider": "ccg",
           "baseUrl": "https://api.commandcode.ai/provider/v1",
           "api": "openai-completions",

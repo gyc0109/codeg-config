@@ -103,19 +103,6 @@
             "streaming"
           ]
         },
-        "ocg/kimi-k2.7-code": {
-          "id": "ocg/kimi-k2.7-code",
-          "name": "OCG Kimi K2.7 Code",
-          "contextWindow": 262144,
-          "maxTokens": 262144,
-          "supportsReasoning": true,
-          "supportsVision": true,
-          "supportsAttachments": true,
-          "capabilities": [
-            "tools",
-            "streaming"
-          ]
-        },
         "ocg/kimi-k3": {
           "id": "ocg/kimi-k3",
           "name": "OCG Kimi K3",
@@ -224,19 +211,6 @@
           "id": "ocg/qwen3.8-max",
           "name": "OCG Qwen3.8 Max",
           "contextWindow": 1000000,
-          "maxTokens": 131072,
-          "supportsReasoning": true,
-          "supportsVision": true,
-          "supportsAttachments": true,
-          "capabilities": [
-            "tools",
-            "streaming"
-          ]
-        },
-        "ocg/step-5-preview": {
-          "id": "ocg/step-5-preview",
-          "name": "OCG step-5-preview",
-          "contextWindow": 262144,
           "maxTokens": 131072,
           "supportsReasoning": true,
           "supportsVision": true,
@@ -792,19 +766,6 @@
             "streaming"
           ]
         },
-        "ccg/stepfun/Step-5-Preview": {
-          "id": "ccg/stepfun/Step-5-Preview",
-          "name": "CCG Step 5 Preview",
-          "contextWindow": 1000000,
-          "maxTokens": 131072,
-          "supportsReasoning": true,
-          "supportsVision": true,
-          "supportsAttachments": true,
-          "capabilities": [
-            "tools",
-            "streaming"
-          ]
-        },
         "ccg/tencent/hy3-paid": {
           "id": "ccg/tencent/hy3-paid",
           "name": "CCG Tencent Hy3",
@@ -1207,6 +1168,32 @@
             "tools",
             "streaming"
           ]
+        },
+        "ocg/step-5": {
+          "id": "ocg/step-5",
+          "name": "OCG step-5",
+          "contextWindow": 262144,
+          "maxTokens": 131072,
+          "supportsReasoning": true,
+          "supportsVision": true,
+          "supportsAttachments": true,
+          "capabilities": [
+            "tools",
+            "streaming"
+          ]
+        },
+        "ccg/stepfun/Step-5": {
+          "id": "ccg/stepfun/Step-5",
+          "name": "CCG Step 5",
+          "contextWindow": 1000000,
+          "maxTokens": 131072,
+          "supportsReasoning": true,
+          "supportsVision": true,
+          "supportsAttachments": true,
+          "capabilities": [
+            "tools",
+            "streaming"
+          ]
         }
       },
       "discoveredModelIds": [
@@ -1217,7 +1204,6 @@
         "ocg/glm-5.3-flash",
         "ocg/hy3",
         "ocg/hy4-preview",
-        "ocg/kimi-k2.7-code",
         "ocg/kimi-k3",
         "ocg/kimi-k3.1-pro",
         "ocg/longcat-2.5",
@@ -1228,7 +1214,7 @@
         "ocg/qwen3.7-plus",
         "ocg/qwen3.8-flash",
         "ocg/qwen3.8-max",
-        "ocg/step-5-preview",
+        "ocg/step-5",
         "ccg/MiniMaxAI/MiniMax-M2.5",
         "ccg/MiniMaxAI/MiniMax-M3",
         "ccg/Qwen/Qwen3.6-Plus",
@@ -1271,7 +1257,7 @@
         "ccg/nvidia/nemotron-3.5-super-vl",
         "ccg/stealth/glyph-cluster:free",
         "ccg/stepfun/Step-3.7-Flash",
-        "ccg/stepfun/Step-5-Preview",
+        "ccg/stepfun/Step-5",
         "ccg/tencent/hy3-paid",
         "ccg/tencent/hy4-preview",
         "ccg/xai/grok-4.5",
