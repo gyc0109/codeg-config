@@ -646,5 +646,41 @@
     "kind": "regular",
     "alias": null,
     "group_id": null
+  },
+  {
+    "id": 37,
+    "name": "Personal agent",
+    "path": "/root/.local/share/codeg/personal-agent",
+    "git_branch": null,
+    "default_agent_type": null,
+    "last_opened_at": "2026-11-28T08:38:28.398515279+00:00",
+    "created_at": "2026-11-28T08:38:28.398515279+00:00",
+    "updated_at": "2026-11-28T08:38:28.398515279+00:00",
+    "deleted_at": null,
+    "is_open": 0,
+    "sort_order": 35,
+    "color": "inherit",
+    "parent_id": null,
+    "kind": "personal",
+    "alias": null,
+    "group_id": null
+  },
+  {
+    "id": 38,
+    "name": "tmp",
+    "path": "/tmp",
+    "git_branch": null,
+    "default_agent_type": null,
+    "last_opened_at": "2026-11-28T13:27:48.816457220+00:00",
+    "created_at": "2026-11-28T13:27:48.816457220+00:00",
+    "updated_at": "2026-11-28T13:27:48.816457220+00:00",
+    "deleted_at": null,
+    "is_open": 0,
+    "sort_order": 36,
+    "color": "inherit",
+    "parent_id": null,
+    "kind": "regular",
+    "alias": null,
+    "group_id": null
   }
 ]

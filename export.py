@@ -48,6 +48,9 @@ SECRET_VALUE_RE = re.compile(
 # codeg 自己的 service token 形如 Gyc-xxxxxxxxxxxx
 CODEG_TOKEN_RE = re.compile(r"\bGyc-[A-Za-z0-9_\-]{8,}\b")
 REDACTED = "${REDACTED}"
+# env_json 这类“JSON 字符串”列：值里内嵌 "XXX_API_KEY": "真key"，按字符串扫描时
+# 上面的 key 名规则看不到，需单独脱敏（历史踩过：COMMAND_CODE_API_KEY 泄漏）
+EMBEDDED_APIKEY_RE = re.compile(r'("[A-Za-z0-9_]*(?:API_?KEY|TOKEN|SECRET)"\s*:\s*")([^"]{8,})(")')
 
 
 def scrub_row(row):
@@ -81,7 +84,8 @@ def scrub(obj, parent_key=""):
     if isinstance(obj, list):
         return [scrub(v, parent_key) for v in obj]
     if isinstance(obj, str):
-        return CODEG_TOKEN_RE.sub(REDACTED, SECRET_VALUE_RE.sub(REDACTED, obj))
+        s = CODEG_TOKEN_RE.sub(REDACTED, SECRET_VALUE_RE.sub(REDACTED, obj))
+        return EMBEDDED_APIKEY_RE.sub(lambda m: m.group(1) + REDACTED + m.group(3), s)
     return obj
 
 

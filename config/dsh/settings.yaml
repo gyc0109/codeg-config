@@ -8,8 +8,8 @@ llm-pi-ai:
       baseURL: http://127.0.0.1:4000/v1
       apiKeyEnv: DEEPSEEK_API_KEY
       models:
-        - id: ocg/beam-free
-          name: OCG beam-free
+        - id: ocg/beam-contributor
+          name: OCG beam-contributor
           contextWindow: 262144
         - id: ocg/deepseek-v4-pro
           name: OCG deepseek-v4-pro
@@ -122,6 +122,9 @@ llm-pi-ai:
         - id: ccg/Qwen/Qwen4-Max
           name: CCG Qwen/Qwen4-Max
           contextWindow: 1000000
+        - id: ccg/amazon/ergo-1.0
+          name: CCG amazon/ergo-1.0
+          contextWindow: 1048576
         - id: ccg/deepseek/deepseek-v4-flash
           name: CCG deepseek/deepseek-v4-flash
           contextWindow: 1000000
@@ -218,6 +221,9 @@ llm-pi-ai:
         - id: ccg/stepfun/Step-3.7-Flash
           name: CCG stepfun/Step-3.7-Flash
           contextWindow: 256000
+        - id: ccg/stepfun/Step-5
+          name: CCG stepfun/Step-5
+          contextWindow: 1000000
         - id: ccg/tencent/hy3-paid
           name: CCG tencent/hy3-paid
           contextWindow: 262144
@@ -263,8 +269,8 @@ llm-pi-ai:
         - id: ccg/zai-org/GLM-5.3
           name: CCG zai-org/GLM-5.3
           contextWindow: 1000000
-        - id: ccg/stepfun/Step-5
-          name: CCG stepfun/Step-5
+        - id: ccg/zai-org/GLM-5.4
+          name: CCG zai-org/GLM-5.4
           contextWindow: 1000000
     ds:
       displayName: DeepSeek Official

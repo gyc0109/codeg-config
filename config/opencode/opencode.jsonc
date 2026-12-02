@@ -9,9 +9,9 @@
         "apiKey": "local"
       },
       "models": {
-        "beam-free": {
-          "name": "OCG beam-free",
-          "id": "beam-free",
+        "beam-contributor": {
+          "name": "OCG Beam Contributor",
+          "id": "beam-contributor",
           "contextWindow": 262144,
           "maxTokens": 131072
         },
@@ -235,6 +235,12 @@
           "contextWindow": 1000000,
           "maxTokens": 131072
         },
+        "amazon/ergo-1.0": {
+          "name": "CCG Ergo 1.0",
+          "id": "amazon/ergo-1.0",
+          "contextWindow": 1048576,
+          "maxTokens": 131072
+        },
         "deepseek/deepseek-v4-flash": {
           "name": "CCG DeepSeek V4 Flash (latest)",
           "id": "deepseek/deepseek-v4-flash",
@@ -427,6 +433,12 @@
           "contextWindow": 256000,
           "maxTokens": 131072
         },
+        "stepfun/Step-5": {
+          "name": "CCG Step 5",
+          "id": "stepfun/Step-5",
+          "contextWindow": 1000000,
+          "maxTokens": 131072
+        },
         "tencent/hy3-paid": {
           "name": "CCG Tencent Hy3",
           "id": "tencent/hy3-paid",
@@ -517,9 +529,9 @@
           "contextWindow": 1000000,
           "maxTokens": 131072
         },
-        "stepfun/Step-5": {
-          "name": "CCG Step 5",
-          "id": "stepfun/Step-5",
+        "zai-org/GLM-5.4": {
+          "name": "CCG GLM-5.4",
+          "id": "zai-org/GLM-5.4",
           "contextWindow": 1000000,
           "maxTokens": 131072
         }
@@ -642,7 +654,7 @@
       }
     }
   },
-  "model": "ocg/beam-free",
+  "model": "ocg/beam-contributor",
   "disabled_providers": [
     "opencode-go"
   ]

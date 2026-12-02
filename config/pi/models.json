@@ -7,8 +7,8 @@
       "api": "openai-completions",
       "models": [
         {
-          "id": "beam-free",
-          "name": "OCG beam-free",
+          "id": "beam-contributor",
+          "name": "OCG Beam Contributor",
           "provider": "ocg",
           "baseUrl": "http://127.0.0.1:8899/v1",
           "api": "openai-completions",
@@ -735,6 +735,26 @@
           }
         },
         {
+          "id": "amazon/ergo-1.0",
+          "name": "CCG Ergo 1.0",
+          "provider": "ccg",
+          "baseUrl": "https://api.commandcode.ai/provider/v1",
+          "api": "openai-completions",
+          "reasoning": true,
+          "input": [
+            "text",
+            "image"
+          ],
+          "contextWindow": 1048576,
+          "maxTokens": 131072,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          }
+        },
+        {
           "id": "deepseek/deepseek-v4-flash",
           "name": "CCG DeepSeek V4 Flash (latest)",
           "provider": "ccg",
@@ -1375,6 +1395,26 @@
           }
         },
         {
+          "id": "stepfun/Step-5",
+          "name": "CCG Step 5",
+          "provider": "ccg",
+          "baseUrl": "https://api.commandcode.ai/provider/v1",
+          "api": "openai-completions",
+          "reasoning": true,
+          "input": [
+            "text",
+            "image"
+          ],
+          "contextWindow": 1000000,
+          "maxTokens": 131072,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          }
+        },
+        {
           "id": "tencent/hy3-paid",
           "name": "CCG Tencent Hy3",
           "provider": "ccg",
@@ -1675,8 +1715,8 @@
           }
         },
         {
-          "id": "stepfun/Step-5",
-          "name": "CCG Step 5",
+          "id": "zai-org/GLM-5.4",
+          "name": "CCG GLM-5.4",
           "provider": "ccg",
           "baseUrl": "https://api.commandcode.ai/provider/v1",
           "api": "openai-completions",

@@ -8,7 +8,10 @@
     "created_at": "2026-09-11T19:00:42.117788985+00:00",
     "updated_at": "2026-10-08T03:17:52.457425201+00:00",
     "agent_type": "kimi_code",
-    "model": "ocg/beam-free"
+    "model": "ocg/beam-contributor",
+    "endpoints_json": "[]",
+    "models_json": "[{\"id\":\"ocg/beam-contributor\"}]",
+    "preset_id": null
   },
   {
     "id": 2,
@@ -19,7 +22,10 @@
     "created_at": "2026-09-11T19:03:45.743269217+00:00",
     "updated_at": "1794460947",
     "agent_type": "grok",
-    "model": "ocg/glm-5.3-flash"
+    "model": "ocg/glm-5.3-flash",
+    "endpoints_json": "[]",
+    "models_json": "[{\"id\":\"ocg/glm-5.3-flash\"}]",
+    "preset_id": null
   },
   {
     "id": 3,
@@ -30,7 +36,10 @@
     "created_at": "2026-09-11T19:03:45.764299823+00:00",
     "updated_at": "2026-10-08T03:17:52.498703017+00:00",
     "agent_type": "deepseek",
-    "model": "ocg/beam-free"
+    "model": "ocg/beam-contributor",
+    "endpoints_json": "[]",
+    "models_json": "[{\"id\":\"ocg/beam-contributor\"}]",
+    "preset_id": null
   },
   {
     "id": 4,
@@ -41,7 +50,10 @@
     "created_at": "2026-09-11T19:12:12.552332676+00:00",
     "updated_at": "2026-10-08T03:17:52.591617615+00:00",
     "agent_type": "claude_code",
-    "model": "{\"main\": \"ocg/beam-free\", \"reasoning\": \"ocg/beam-free\", \"haiku\": \"ocg/beam-free\", \"sonnet\": \"ocg/beam-free\", \"opus\": \"ocg/deepseek-v4.1-flash\", \"customOption\": \"ocg/beam-free\", \"customOptionName\": \"OCG Beam Free\", \"customOptionDescription\": \"OpenCode Go \\u514d\\u8d39\\u6863\"}"
+    "model": "{\"main\": \"ocg/beam-contributor\", \"reasoning\": \"ocg/beam-contributor\", \"haiku\": \"ocg/beam-contributor\", \"sonnet\": \"ocg/beam-contributor\", \"opus\": \"ocg/deepseek-v4.1-flash\", \"customOption\": \"ocg/beam-contributor\", \"customOptionName\": \"OCG Beam Contributor\", \"customOptionDescription\": \"OpenCode Go \\u514d\\u8d39\\u6863\"}",
+    "endpoints_json": "[{\"protocol\":\"anthropic_messages\",\"baseUrl\":\"http://127.0.0.1:4000\"}]",
+    "models_json": "[{\"id\":\"ocg/beam-contributor\"},{\"id\":\"ocg/deepseek-v4.1-flash\"}]",
+    "preset_id": null
   },
   {
     "id": 5,
@@ -52,7 +64,10 @@
     "created_at": "2026-09-30T01:53:40.891409392+00:00",
     "updated_at": "2026-10-09T01:42:03.468167482+00:00",
     "agent_type": "claude_code",
-    "model": "{\"main\": \"ccg/z-ai/glm-5.3-flash\", \"reasoning\": \"ccg/deepseek/deepseek-v4.1-flash\", \"haiku\": \"ccg/deepseek/deepseek-v4.1-flash\", \"sonnet\": \"ccg/z-ai/glm-5.3-flash\", \"opus\": \"ccg/xiaomi/mimo-v2.6-pro\", \"customOption\": \"ccg/gpt-6-luna\", \"customOptionName\": \"CCG GPT-6 Luna\", \"customOptionDescription\": \"Command Code GOAT \\u00b7 \\u5907\\u7528\\u5747\\u8861\\u6a21\\u578b\"}"
+    "model": "{\"main\": \"ccg/z-ai/glm-5.3-flash\", \"reasoning\": \"ccg/deepseek/deepseek-v4.1-flash\", \"haiku\": \"ccg/deepseek/deepseek-v4.1-flash\", \"sonnet\": \"ccg/z-ai/glm-5.3-flash\", \"opus\": \"ccg/xiaomi/mimo-v2.6-pro\", \"customOption\": \"ccg/gpt-6-luna\", \"customOptionName\": \"CCG GPT-6 Luna\", \"customOptionDescription\": \"Command Code GOAT \\u00b7 \\u5907\\u7528\\u5747\\u8861\\u6a21\\u578b\"}",
+    "endpoints_json": "[{\"protocol\":\"anthropic_messages\",\"baseUrl\":\"http://127.0.0.1:4000\"}]",
+    "models_json": "[{\"id\":\"ccg/z-ai/glm-5.3-flash\"},{\"id\":\"ccg/deepseek/deepseek-v4.1-flash\"},{\"id\":\"ccg/xiaomi/mimo-v2.6-pro\"},{\"id\":\"ccg/gpt-6-luna\"}]",
+    "preset_id": null
   },
   {
     "id": 6,
@@ -63,7 +78,10 @@
     "created_at": "2026-09-30T02:09:06.724545437+00:00",
     "updated_at": "2026-09-30T03:25:38.580745113+00:00",
     "agent_type": "grok",
-    "model": "ccg/xai/grok-4.7"
+    "model": "ccg/xai/grok-4.7",
+    "endpoints_json": "[]",
+    "models_json": "[{\"id\":\"ccg/xai/grok-4.7\"}]",
+    "preset_id": null
   },
   {
     "id": 7,
@@ -74,7 +92,10 @@
     "created_at": "2026-09-30T02:09:06.757879717+00:00",
     "updated_at": "2026-09-30T03:25:38.640934417+00:00",
     "agent_type": "deepseek",
-    "model": "ccg/deepseek/deepseek-v4.1-flash"
+    "model": "ccg/deepseek/deepseek-v4.1-flash",
+    "endpoints_json": "[]",
+    "models_json": "[{\"id\":\"ccg/deepseek/deepseek-v4.1-flash\"}]",
+    "preset_id": null
   },
   {
     "id": 8,
@@ -85,7 +106,10 @@
     "created_at": "2026-09-30T02:09:06.789856854+00:00",
     "updated_at": "2026-09-30T03:25:38.672447770+00:00",
     "agent_type": "kimi_code",
-    "model": "ccg/moonshotai/Kimi-K3"
+    "model": "ccg/moonshotai/Kimi-K3",
+    "endpoints_json": "[]",
+    "models_json": "[{\"id\":\"ccg/moonshotai/Kimi-K3\"}]",
+    "preset_id": null
   },
   {
     "id": 9,
@@ -96,7 +120,10 @@
     "created_at": "2026-10-08T03:46:00.585350010+00:00",
     "updated_at": "2026-10-08T06:20:25.391420819+00:00",
     "agent_type": "kimi_code",
-    "model": "ds/deepseek-flash"
+    "model": "ds/deepseek-flash",
+    "endpoints_json": "[]",
+    "models_json": "[{\"id\":\"ds/deepseek-flash\"}]",
+    "preset_id": null
   },
   {
     "id": 10,
@@ -107,7 +134,10 @@
     "created_at": "2026-10-08T03:46:00.592185016+00:00",
     "updated_at": "2026-10-08T06:20:25.410105213+00:00",
     "agent_type": "grok",
-    "model": "ds/deepseek-flash"
+    "model": "ds/deepseek-flash",
+    "endpoints_json": "[]",
+    "models_json": "[{\"id\":\"ds/deepseek-flash\"}]",
+    "preset_id": null
   },
   {
     "id": 11,
@@ -118,7 +148,10 @@
     "created_at": "2026-10-08T03:46:00.603010552+00:00",
     "updated_at": "2026-10-08T06:20:25.424435150+00:00",
     "agent_type": "deepseek",
-    "model": "ds/deepseek-flash"
+    "model": "ds/deepseek-flash",
+    "endpoints_json": "[]",
+    "models_json": "[{\"id\":\"ds/deepseek-flash\"}]",
+    "preset_id": null
   },
   {
     "id": 12,
@@ -129,7 +162,10 @@
     "created_at": "2026-10-08T05:35:08.689810038+00:00",
     "updated_at": "2026-10-08T06:20:25.437348774+00:00",
     "agent_type": "kimi_code",
-    "model": "ark/deepseek-v4-1-flash-260910"
+    "model": "ark/deepseek-v4-1-flash-260910",
+    "endpoints_json": "[]",
+    "models_json": "[{\"id\":\"ark/deepseek-v4-1-flash-260910\"}]",
+    "preset_id": null
   },
   {
     "id": 13,
@@ -140,7 +176,10 @@
     "created_at": "2026-10-08T05:35:08.699847915+00:00",
     "updated_at": "2026-10-08T06:20:25.450797862+00:00",
     "agent_type": "grok",
-    "model": "ark/doubao-seed-2-1-pro-260915"
+    "model": "ark/doubao-seed-2-1-pro-260915",
+    "endpoints_json": "[]",
+    "models_json": "[{\"id\":\"ark/doubao-seed-2-1-pro-260915\"}]",
+    "preset_id": null
   },
   {
     "id": 14,
@@ -151,7 +190,10 @@
     "created_at": "2026-10-08T05:35:08.711069295+00:00",
     "updated_at": "2026-10-08T06:20:25.462218341+00:00",
     "agent_type": "deepseek",
-    "model": "ark/deepseek-v4-pro-ga-260813"
+    "model": "ark/deepseek-v4-pro-ga-260813",
+    "endpoints_json": "[]",
+    "models_json": "[{\"id\":\"ark/deepseek-v4-pro-ga-260813\"}]",
+    "preset_id": null
   },
   {
     "id": 15,
@@ -162,7 +204,10 @@
     "created_at": "2026-10-08T06:20:35.765766183+00:00",
     "updated_at": "2026-10-08T06:20:35.765766183+00:00",
     "agent_type": "claude_code",
-    "model": "{\"main\": \"ds/deepseek-flash\", \"reasoning\": \"ds/deepseek-flash\", \"haiku\": \"ds/deepseek-flash\", \"sonnet\": \"ds/deepseek-flash\", \"opus\": \"ds/deepseek-flash\"}"
+    "model": "{\"main\": \"ds/deepseek-flash\", \"reasoning\": \"ds/deepseek-flash\", \"haiku\": \"ds/deepseek-flash\", \"sonnet\": \"ds/deepseek-flash\", \"opus\": \"ds/deepseek-flash\"}",
+    "endpoints_json": "[{\"protocol\":\"anthropic_messages\",\"baseUrl\":\"http://127.0.0.1:4000\"}]",
+    "models_json": "[{\"id\":\"ds/deepseek-flash\"}]",
+    "preset_id": null
   },
   {
     "id": 16,
@@ -173,6 +218,9 @@
     "created_at": "2026-10-08T06:20:35.777010127+00:00",
     "updated_at": "2026-10-08T06:20:35.777010127+00:00",
     "agent_type": "claude_code",
-    "model": "{\"main\": \"ark/doubao-seed-2-1-pro-260915\", \"reasoning\": \"ark/doubao-seed-2-1-pro-260915\", \"haiku\": \"ark/doubao-seed-2-1-lite-260915\", \"sonnet\": \"ark/doubao-seed-2-1-pro-260915\", \"opus\": \"ark/glm-5-2-260617\"}"
+    "model": "{\"main\": \"ark/doubao-seed-2-1-pro-260915\", \"reasoning\": \"ark/doubao-seed-2-1-pro-260915\", \"haiku\": \"ark/doubao-seed-2-1-lite-260915\", \"sonnet\": \"ark/doubao-seed-2-1-pro-260915\", \"opus\": \"ark/glm-5-2-260617\"}",
+    "endpoints_json": "[{\"protocol\":\"anthropic_messages\",\"baseUrl\":\"http://127.0.0.1:4000\"}]",
+    "models_json": "[{\"id\":\"ark/doubao-seed-2-1-pro-260915\"},{\"id\":\"ark/doubao-seed-2-1-lite-260915\"},{\"id\":\"ark/glm-5-2-260617\"}]",
+    "preset_id": null
   }
 ]

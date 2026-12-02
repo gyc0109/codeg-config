@@ -1,11 +1,11 @@
-default_model = "ocg/beam-free"
+default_model = "ocg/beam-contributor"
 default_provider = "opencode-go"
 
 [providers.opencode-go]
 type = "openai"
 base_url = "http://127.0.0.1:8899/v1"
 api_key = "local"
-default_model = "beam-free"
+default_model = "beam-contributor"
 
 [providers.commandcode]
 type = "openai"
@@ -25,9 +25,9 @@ base_url = "http://127.0.0.1:8897/v1"
 api_key = "local"
 default_model = "deepseek-v4-1-flash-260910"
 
-[models."ocg/beam-free"]
+[models."ocg/beam-contributor"]
 provider = "opencode-go"
-model = "beam-free"
+model = "beam-contributor"
 max_context_size = 262144
 
 [models."ocg/deepseek-v4-pro"]
@@ -205,6 +205,11 @@ provider = "commandcode"
 model = "Qwen/Qwen4-Max"
 max_context_size = 1000000
 
+[models."ccg/amazon/ergo-1.0"]
+provider = "commandcode"
+model = "amazon/ergo-1.0"
+max_context_size = 1048576
+
 [models."ccg/deepseek/deepseek-v4-flash"]
 provider = "commandcode"
 model = "deepseek/deepseek-v4-flash"
@@ -365,6 +370,11 @@ provider = "commandcode"
 model = "stepfun/Step-3.7-Flash"
 max_context_size = 256000
 
+[models."ccg/stepfun/Step-5"]
+provider = "commandcode"
+model = "stepfun/Step-5"
+max_context_size = 1000000
+
 [models."ccg/tencent/hy3-paid"]
 provider = "commandcode"
 model = "tencent/hy3-paid"
@@ -440,9 +450,9 @@ provider = "commandcode"
 model = "zai-org/GLM-5.3"
 max_context_size = 1000000
 
-[models."ccg/stepfun/Step-5"]
+[models."ccg/zai-org/GLM-5.4"]
 provider = "commandcode"
-model = "stepfun/Step-5"
+model = "zai-org/GLM-5.4"
 max_context_size = 1000000
 
 [models."ds/deepseek-flash"]

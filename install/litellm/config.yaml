@@ -36,9 +36,11 @@ model_list:
 
 
 
-- model_name: ocg/beam-free
+
+
+- model_name: ocg/beam-contributor
   litellm_params:
-    model: openai/beam-free
+    model: openai/beam-contributor
     api_base: http://127.0.0.1:8899/v1
     api_key: local
     additional_drop_params: &id001
@@ -60,7 +62,7 @@ model_list:
         - truncation
         - max_tool_calls
   model_info:
-    id: ocg/beam-free
+    id: ocg/beam-contributor
 - model_name: ocg/deepseek-v4-pro
   litellm_params:
     model: openai/deepseek-v4-pro
@@ -381,6 +383,14 @@ model_list:
     additional_drop_params: *id001
   model_info:
     id: ccg/Qwen/Qwen4-Max
+- model_name: ccg/amazon/ergo-1.0
+  litellm_params:
+    model: openai/amazon/ergo-1.0
+    api_base: https://api.commandcode.ai/provider/v1
+    api_key: ${COMMANDCODE_API_KEY}
+    additional_drop_params: *id001
+  model_info:
+    id: ccg/amazon/ergo-1.0
 - model_name: ccg/deepseek/deepseek-v4-flash
   litellm_params:
     model: openai/deepseek/deepseek-v4-flash
@@ -765,6 +775,14 @@ model_list:
     additional_drop_params: *id001
   model_info:
     id: ccg/zai-org/GLM-5.3
+- model_name: ccg/zai-org/GLM-5.4
+  litellm_params:
+    model: openai/zai-org/GLM-5.4
+    api_base: https://api.commandcode.ai/provider/v1
+    api_key: ${COMMANDCODE_API_KEY}
+    additional_drop_params: *id001
+  model_info:
+    id: ccg/zai-org/GLM-5.4
 - model_name: ds/deepseek-flash
   litellm_params:
     model: openai/ds/deepseek-flash

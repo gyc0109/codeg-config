@@ -5,16 +5,16 @@
       "provider": {
         "name": "LiteLLM (OpenAI Compatible)",
         "baseUrl": "http://127.0.0.1:4000/v1",
-        "defaultModelId": "ocg/beam-free",
+        "defaultModelId": "ocg/beam-contributor",
         "capabilities": [
           "tools",
           "streaming"
         ]
       },
       "models": {
-        "ocg/beam-free": {
-          "id": "ocg/beam-free",
-          "name": "OCG beam-free",
+        "ocg/beam-contributor": {
+          "id": "ocg/beam-contributor",
+          "name": "OCG Beam Contributor",
           "contextWindow": 262144,
           "maxTokens": 131072,
           "supportsReasoning": true,
@@ -1197,7 +1197,7 @@
         }
       },
       "discoveredModelIds": [
-        "ocg/beam-free",
+        "ocg/beam-contributor",
         "ocg/deepseek-v4-pro",
         "ocg/deepseek-v4.1-flash",
         "ocg/glm-5.3",

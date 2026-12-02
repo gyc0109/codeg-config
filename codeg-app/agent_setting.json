@@ -5,11 +5,13 @@
     "registry_id": "claude-acp",
     "enabled": 1,
     "sort_order": 1,
-    "installed_version": "0.109.0",
+    "installed_version": "0.113.0",
     "env_json": "{\"ANTHROPIC_AUTH_TOKEN\": \"local\", \"ANTHROPIC_BASE_URL\": \"http://127.0.0.1:4000\", \"ANTHROPIC_CUSTOM_MODEL_OPTION\": \"ocg/gpt-6-luna\", \"ANTHROPIC_CUSTOM_MODEL_OPTION_DESCRIPTION\": \"OpenCode GO · 备用均衡模型\", \"ANTHROPIC_CUSTOM_MODEL_OPTION_NAME\": \"OCG GPT-6 Luna\", \"ANTHROPIC_DEFAULT_HAIKU_MODEL\": \"ocg/deepseek-v4.1-flash\", \"ANTHROPIC_DEFAULT_OPUS_MODEL\": \"ocg/qwen3.8-max\", \"ANTHROPIC_DEFAULT_SONNET_MODEL\": \"ocg/glm-5.3-flash\", \"ANTHROPIC_MODEL\": \"ocg/glm-5.3-flash\"}",
     "created_at": "2026-09-11T17:31:02.600197409+00:00",
-    "updated_at": "2026-11-19T03:23:38.657707003+00:00",
-    "model_provider_id": 5
+    "updated_at": "2026-11-30T03:17:44.376265750+00:00",
+    "model_provider_id": 5,
+    "model_provider_protocol": "anthropic_messages",
+    "model_provider_model": "{\"main\": \"ccg/z-ai/glm-5.3-flash\", \"reasoning\": \"ccg/deepseek/deepseek-v4.1-flash\", \"haiku\": \"ccg/deepseek/deepseek-v4.1-flash\", \"sonnet\": \"ccg/z-ai/glm-5.3-flash\", \"opus\": \"ccg/xiaomi/mimo-v2.6-pro\", \"customOption\": \"ccg/gpt-6-luna\", \"customOptionName\": \"CCG GPT-6 Luna\", \"customOptionDescription\": \"Command Code GOAT \\u00b7 \\u5907\\u7528\\u5747\\u8861\\u6a21\\u578b\"}"
   },
   {
     "id": 2,
@@ -17,11 +19,13 @@
     "registry_id": "codex-acp",
     "enabled": 1,
     "sort_order": 7,
-    "installed_version": "2.8.0",
+    "installed_version": "2.12.1",
     "env_json": "{\"OPENAI_BASE_URL\":\"http://127.0.0.1:4000/v1\",\"OPENAI_MODEL\":\"ocg/gpt-6-luna\",\"OPENCODE_GO_KEY\":\"local\"}",
     "created_at": "2026-09-11T17:31:02.602867301+00:00",
-    "updated_at": "2026-11-19T03:23:38.897836249+00:00",
-    "model_provider_id": null
+    "updated_at": "2026-11-30T03:17:45.387464080+00:00",
+    "model_provider_id": null,
+    "model_provider_protocol": null,
+    "model_provider_model": null
   },
   {
     "id": 3,
@@ -29,11 +33,13 @@
     "registry_id": "gemini",
     "enabled": 1,
     "sort_order": 10,
-    "installed_version": "0.70.0",
+    "installed_version": "0.71.1",
     "env_json": null,
     "created_at": "2026-09-11T17:31:02.603695284+00:00",
-    "updated_at": "2026-11-19T03:23:39.203835667+00:00",
-    "model_provider_id": null
+    "updated_at": "2026-11-30T03:17:45.798658058+00:00",
+    "model_provider_id": null,
+    "model_provider_protocol": null,
+    "model_provider_model": null
   },
   {
     "id": 4,
@@ -41,11 +47,13 @@
     "registry_id": "openclaw-acp",
     "enabled": 1,
     "sort_order": 9,
-    "installed_version": "2026.11.6",
+    "installed_version": "2026.11.12",
     "env_json": null,
     "created_at": "2026-09-11T17:31:02.605418334+00:00",
-    "updated_at": "2026-11-19T03:23:39.481741246+00:00",
-    "model_provider_id": null
+    "updated_at": "2026-11-30T03:17:45.766655753+00:00",
+    "model_provider_id": null,
+    "model_provider_protocol": null,
+    "model_provider_model": null
   },
   {
     "id": 5,
@@ -53,11 +61,13 @@
     "registry_id": "opencode",
     "enabled": 1,
     "sort_order": 2,
-    "installed_version": "2.3.2",
+    "installed_version": "2.4.2",
     "env_json": null,
     "created_at": "2026-09-11T17:31:02.605936350+00:00",
-    "updated_at": "2026-11-20T13:26:06.957405841+00:00",
-    "model_provider_id": null
+    "updated_at": "2026-12-02T06:50:53.009549623+00:00",
+    "model_provider_id": null,
+    "model_provider_protocol": null,
+    "model_provider_model": null
   },
   {
     "id": 6,
@@ -65,11 +75,13 @@
     "registry_id": "cline",
     "enabled": 1,
     "sort_order": 8,
-    "installed_version": "3.0.74",
-    "env_json": "{\"CLINE_API_KEY\":\"local\",\"CLINE_BASE_URL\":\"http://127.0.0.1:4000/v1\",\"CLINE_MODEL\":\"ocg/beam-free\",\"CLINE_PROVIDER\":\"openai-compatible\"}",
+    "installed_version": "3.0.76",
+    "env_json": "{\"CLINE_API_KEY\":\"local\",\"CLINE_BASE_URL\":\"http://127.0.0.1:4000/v1\",\"CLINE_MODEL\":\"ocg/beam-contributor\",\"CLINE_PROVIDER\":\"openai-compatible\"}",
     "created_at": "2026-09-11T17:31:02.608362155+00:00",
-    "updated_at": "2026-11-19T03:23:39.047091052+00:00",
-    "model_provider_id": null
+    "updated_at": "2026-11-30T03:17:44.539101819+00:00",
+    "model_provider_id": null,
+    "model_provider_protocol": null,
+    "model_provider_model": null
   },
   {
     "id": 7,
@@ -77,11 +89,13 @@
     "registry_id": "hermes",
     "enabled": 1,
     "sort_order": 4,
-    "installed_version": "0.23.3",
-    "env_json": "{\"HERMES_INFERENCE_MODEL\":\"beam-free\",\"HERMES_INFERENCE_PROVIDER\":\"custom:ocg-beam-free\"}",
+    "installed_version": "0.23.5",
+    "env_json": "{\"HERMES_INFERENCE_MODEL\":\"beam-contributor\",\"HERMES_INFERENCE_PROVIDER\":\"custom:ocg-beam-contributor\"}",
     "created_at": "2026-09-11T17:31:02.609713809+00:00",
-    "updated_at": "2026-11-19T03:23:39.428992482+00:00",
-    "model_provider_id": null
+    "updated_at": "2026-11-30T03:17:45.709149428+00:00",
+    "model_provider_id": null,
+    "model_provider_protocol": null,
+    "model_provider_model": null
   },
   {
     "id": 8,
@@ -89,11 +103,13 @@
     "registry_id": "codebuddy-code",
     "enabled": 1,
     "sort_order": 5,
-    "installed_version": "2.185.0",
+    "installed_version": "2.187.0",
     "env_json": "{\"CODEBUDDY_API_KEY\": \"local\", \"CODEBUDDY_BASE_URL\": \"http://127.0.0.1:4000/v1\", \"CODEBUDDY_DISABLE_BUILTIN_MODELS\": \"1\", \"CODEBUDDY_MODEL\": \"ocg/glm-5.3-flash\"}",
     "created_at": "2026-09-11T17:31:02.611143292+00:00",
-    "updated_at": "2026-11-19T03:23:39.178429601+00:00",
-    "model_provider_id": null
+    "updated_at": "2026-11-30T03:17:45.151108870+00:00",
+    "model_provider_id": null,
+    "model_provider_protocol": null,
+    "model_provider_model": null
   },
   {
     "id": 9,
@@ -101,11 +117,13 @@
     "registry_id": "kimi-code",
     "enabled": 1,
     "sort_order": 6,
-    "installed_version": "2.7.0",
-    "env_json": "{\"KIMI_MODEL_API_KEY\":\"local\",\"KIMI_MODEL_BASE_URL\":\"http://127.0.0.1:4000/v1\",\"KIMI_MODEL_NAME\":\"ocg/beam-free\"}",
+    "installed_version": "2.8.1",
+    "env_json": "{\"KIMI_MODEL_API_KEY\":\"local\",\"KIMI_MODEL_BASE_URL\":\"http://127.0.0.1:4000/v1\",\"KIMI_MODEL_NAME\":\"ocg/beam-contributor\"}",
     "created_at": "2026-09-11T17:31:02.611707097+00:00",
-    "updated_at": "2026-11-19T03:23:39.178379537+00:00",
-    "model_provider_id": 1
+    "updated_at": "2026-11-30T03:17:45.709085248+00:00",
+    "model_provider_id": 1,
+    "model_provider_protocol": null,
+    "model_provider_model": "ocg/beam-contributor"
   },
   {
     "id": 10,
@@ -113,11 +131,13 @@
     "registry_id": "pi-acp",
     "enabled": 1,
     "sort_order": 0,
-    "installed_version": "0.0.34",
+    "installed_version": "0.0.35",
     "env_json": null,
     "created_at": "2026-09-11T17:31:02.613622583+00:00",
-    "updated_at": "2026-11-19T03:23:39.791862688+00:00",
-    "model_provider_id": null
+    "updated_at": "2026-11-30T03:17:46.003922021+00:00",
+    "model_provider_id": null,
+    "model_provider_protocol": null,
+    "model_provider_model": null
   },
   {
     "id": 11,
@@ -125,11 +145,13 @@
     "registry_id": "grok-build",
     "enabled": 1,
     "sort_order": 11,
-    "installed_version": "1.0.89",
+    "installed_version": "1.0.92",
     "env_json": "{\"GROK_DEFAULT_MODEL\": \"ocg/glm-5.3-flash\", \"GROK_XAI_API_BASE_URL\": \"http://127.0.0.1:4000/v1\", \"OPENAI_MODEL\": \"ocg/glm-5.3-flash\", \"XAI_API_KEY\": \"local\"}",
     "created_at": "2026-09-11T17:31:02.615047110+00:00",
-    "updated_at": "2026-11-19T03:23:39.153856629+00:00",
-    "model_provider_id": 2
+    "updated_at": "2026-11-30T03:17:45.106968853+00:00",
+    "model_provider_id": 2,
+    "model_provider_protocol": null,
+    "model_provider_model": "ocg/glm-5.3-flash"
   },
   {
     "id": 12,
@@ -137,11 +159,13 @@
     "registry_id": "cursor",
     "enabled": 1,
     "sort_order": 12,
-    "installed_version": "2026.11.13-eacade1",
+    "installed_version": "2026.11.22-e9042b2",
     "env_json": null,
     "created_at": "2026-09-11T17:31:02.616319730+00:00",
-    "updated_at": "2026-11-20T13:26:06.962404539+00:00",
-    "model_provider_id": null
+    "updated_at": "2026-12-02T06:50:53.017923596+00:00",
+    "model_provider_id": null,
+    "model_provider_protocol": null,
+    "model_provider_model": null
   },
   {
     "id": 13,
@@ -149,11 +173,13 @@
     "registry_id": "deepseek-acp",
     "enabled": 1,
     "sort_order": 3,
-    "installed_version": "0.11.0",
-    "env_json": "{\"DEEPSEEK_ACP_MODEL\":\"ocg/beam-free\",\"DEEPSEEK_ACP_PROVIDER\":\"ocg\",\"DEEPSEEK_API_KEY\":\"local\",\"DEEPSEEK_BASE_URL\":\"http://127.0.0.1:4000/v1\"}",
+    "installed_version": "0.13.0",
+    "env_json": "{\"DEEPSEEK_ACP_MODEL\":\"ocg/beam-contributor\",\"DEEPSEEK_ACP_PROVIDER\":\"ocg\",\"DEEPSEEK_API_KEY\":\"local\",\"DEEPSEEK_BASE_URL\":\"http://127.0.0.1:4000/v1\"}",
     "created_at": "2026-09-11T17:31:02.616862301+00:00",
-    "updated_at": "2026-11-19T03:23:39.299298128+00:00",
-    "model_provider_id": 3
+    "updated_at": "2026-11-30T03:17:45.758535438+00:00",
+    "model_provider_id": 3,
+    "model_provider_protocol": null,
+    "model_provider_model": "ocg/beam-contributor"
   },
   {
     "id": 14,
@@ -161,11 +187,13 @@
     "registry_id": "qoder-cli",
     "enabled": 1,
     "sort_order": 13,
-    "installed_version": "1.1.93",
+    "installed_version": "1.1.101",
     "env_json": null,
     "created_at": "2026-09-11T17:31:02.618996327+00:00",
-    "updated_at": "2026-11-19T03:23:39.723447621+00:00",
-    "model_provider_id": null
+    "updated_at": "2026-11-30T03:17:45.940322925+00:00",
+    "model_provider_id": null,
+    "model_provider_protocol": null,
+    "model_provider_model": null
   },
   {
     "id": 15,
@@ -173,11 +201,13 @@
     "registry_id": "antigravity-acp",
     "enabled": 1,
     "sort_order": 14,
-    "installed_version": "1.5.0",
+    "installed_version": "1.5.20",
     "env_json": "{\"AGY_LLM_GATEWAY_URL\":\"http://127.0.0.1:4000\"}",
     "created_at": "2026-09-11T17:31:02.620404896+00:00",
-    "updated_at": "2026-11-20T13:26:06.964332757+00:00",
-    "model_provider_id": null
+    "updated_at": "2026-12-02T06:50:53.020751913+00:00",
+    "model_provider_id": null,
+    "model_provider_protocol": null,
+    "model_provider_model": null
   },
   {
     "id": 16,
@@ -188,8 +218,10 @@
     "installed_version": "2.36.0",
     "env_json": null,
     "created_at": "2026-10-16T16:17:18.608129223+00:00",
-    "updated_at": "2026-11-20T13:26:06.966303235+00:00",
-    "model_provider_id": null
+    "updated_at": "2026-12-02T06:50:53.023108984+00:00",
+    "model_provider_id": null,
+    "model_provider_protocol": null,
+    "model_provider_model": null
   },
   {
     "id": 17,
@@ -197,11 +229,13 @@
     "registry_id": "codeg-zcode-acp",
     "enabled": 1,
     "sort_order": 16,
-    "installed_version": "0.89.0",
+    "installed_version": "0.97.0",
     "env_json": null,
     "created_at": "2026-10-16T16:17:18.609963094+00:00",
-    "updated_at": "2026-11-19T03:23:39.680419444+00:00",
-    "model_provider_id": null
+    "updated_at": "2026-11-30T03:17:45.932686356+00:00",
+    "model_provider_id": null,
+    "model_provider_protocol": null,
+    "model_provider_model": null
   },
   {
     "id": 18,
@@ -212,8 +246,10 @@
     "installed_version": "0.213.1",
     "env_json": null,
     "created_at": "2026-10-18T07:29:10.302467201+00:00",
-    "updated_at": "2026-11-20T13:26:06.968173934+00:00",
-    "model_provider_id": null
+    "updated_at": "2026-12-02T06:50:53.031029446+00:00",
+    "model_provider_id": null,
+    "model_provider_protocol": null,
+    "model_provider_model": null
   },
   {
     "id": 19,
@@ -221,11 +257,13 @@
     "registry_id": "codeg-command-code",
     "enabled": 1,
     "sort_order": 18,
-    "installed_version": "1.91.1",
+    "installed_version": "1.93.5",
     "env_json": "{\"COMMAND_CODE_API_KEY\": \"${REDACTED}\"}",
     "created_at": "2026-10-18T07:29:10.305362016+00:00",
-    "updated_at": "2026-11-19T03:23:39.270671410+00:00",
-    "model_provider_id": null
+    "updated_at": "2026-11-30T03:17:45.270017411+00:00",
+    "model_provider_id": null,
+    "model_provider_protocol": null,
+    "model_provider_model": null
   },
   {
     "id": 20,
@@ -233,10 +271,12 @@
     "registry_id": "codeg-minimax-code",
     "enabled": 1,
     "sort_order": 19,
-    "installed_version": "0.7.9",
+    "installed_version": "0.8.0",
     "env_json": null,
     "created_at": "2026-10-28T16:06:27.019695796+00:00",
-    "updated_at": "2026-11-20T13:26:06.969917646+00:00",
-    "model_provider_id": null
+    "updated_at": "2026-12-02T06:50:53.033268497+00:00",
+    "model_provider_id": null,
+    "model_provider_protocol": null,
+    "model_provider_model": null
   }
 ]

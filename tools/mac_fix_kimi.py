@@ -9,7 +9,7 @@ P = os.path.expanduser("~/.kimi-code/config.toml")
 shutil.copy2(P, P + ".bak." + str(int(time.time())))
 
 FIX = {
-    "opencode-go": "beam-free",
+    "opencode-go": "beam-contributor",
     "commandcode": "stealth/glyph-cluster:free",
 }
 

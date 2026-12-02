@@ -2,7 +2,7 @@
   "agents": {
     "defaults": {
       "models": {
-        "ocg/beam-free": {},
+        "ocg/beam-contributor": {},
         "ocg/deepseek-v4-pro": {},
         "ocg/deepseek-v4.1-flash": {},
         "ocg/gemini-4-argon": {},
@@ -38,6 +38,7 @@
         "ccg/Qwen/Qwen3.8-Max-Prime": {},
         "ccg/Qwen/Qwen3.8-Omni-Flash": {},
         "ccg/Qwen/Qwen4-Max": {},
+        "ccg/amazon/ergo-1.0": {},
         "ccg/deepseek/deepseek-v4-flash": {},
         "ccg/deepseek/deepseek-v4-flash-fast": {},
         "ccg/deepseek/deepseek-v4-flash-vision-exp": {},
@@ -70,6 +71,7 @@
         "ccg/ornith/ornith-1.5-122b": {},
         "ccg/stealth/glyph-cluster:free": {},
         "ccg/stepfun/Step-3.7-Flash": {},
+        "ccg/stepfun/Step-5": {},
         "ccg/tencent/hy3-paid": {},
         "ccg/tencent/hy4-flash": {},
         "ccg/tencent/hy4-preview": {},
@@ -85,7 +87,7 @@
         "ccg/zai-org/GLM-5.2": {},
         "ccg/zai-org/GLM-5.2-Fast": {},
         "ccg/zai-org/GLM-5.3": {},
-        "ccg/stepfun/Step-5": {},
+        "ccg/zai-org/GLM-5.4": {},
         "ds/deepseek-flash": {},
         "ds/deepseek-v4-pro": {},
         "ark/deepseek-v4-1-flash-260910": {},
@@ -105,7 +107,7 @@
       },
       "modelPolicy": {
         "allow": [
-          "ocg/beam-free",
+          "ocg/beam-contributor",
           "ocg/deepseek-v4-pro",
           "ocg/deepseek-v4.1-flash",
           "ocg/gemini-4-argon",
@@ -141,6 +143,7 @@
           "ccg/Qwen/Qwen3.8-Max-Prime",
           "ccg/Qwen/Qwen3.8-Omni-Flash",
           "ccg/Qwen/Qwen4-Max",
+          "ccg/amazon/ergo-1.0",
           "ccg/deepseek/deepseek-v4-flash",
           "ccg/deepseek/deepseek-v4-flash-fast",
           "ccg/deepseek/deepseek-v4-flash-vision-exp",
@@ -173,6 +176,7 @@
           "ccg/ornith/ornith-1.5-122b",
           "ccg/stealth/glyph-cluster:free",
           "ccg/stepfun/Step-3.7-Flash",
+          "ccg/stepfun/Step-5",
           "ccg/tencent/hy3-paid",
           "ccg/tencent/hy4-flash",
           "ccg/tencent/hy4-preview",
@@ -188,7 +192,7 @@
           "ccg/zai-org/GLM-5.2",
           "ccg/zai-org/GLM-5.2-Fast",
           "ccg/zai-org/GLM-5.3",
-          "ccg/stepfun/Step-5",
+          "ccg/zai-org/GLM-5.4",
           "ds/deepseek-flash",
           "ds/deepseek-v4-pro",
           "ark/deepseek-v4-1-flash-260910",
@@ -208,7 +212,7 @@
         ]
       },
       "model": {
-        "primary": "ocg/beam-free"
+        "primary": "ocg/beam-contributor"
       }
     },
     "entries": {
@@ -262,8 +266,8 @@
         "api": "openai-completions",
         "models": [
           {
-            "id": "beam-free",
-            "name": "OCG beam-free",
+            "id": "beam-contributor",
+            "name": "OCG Beam Contributor",
             "api": "openai-completions",
             "reasoning": true,
             "input": [
@@ -701,6 +705,18 @@
             "maxTokens": 131072
           },
           {
+            "id": "amazon/ergo-1.0",
+            "name": "CCG Ergo 1.0",
+            "api": "openai-completions",
+            "reasoning": true,
+            "input": [
+              "text",
+              "image"
+            ],
+            "contextWindow": 1048576,
+            "maxTokens": 131072
+          },
+          {
             "id": "deepseek/deepseek-v4-flash",
             "name": "CCG DeepSeek V4 Flash (latest)",
             "api": "openai-completions",
@@ -1085,6 +1101,18 @@
             "maxTokens": 131072
           },
           {
+            "id": "stepfun/Step-5",
+            "name": "CCG Step 5",
+            "api": "openai-completions",
+            "reasoning": true,
+            "input": [
+              "text",
+              "image"
+            ],
+            "contextWindow": 1000000,
+            "maxTokens": 131072
+          },
+          {
             "id": "tencent/hy3-paid",
             "name": "CCG Tencent Hy3",
             "api": "openai-completions",
@@ -1265,8 +1293,8 @@
             "maxTokens": 131072
           },
           {
-            "id": "stepfun/Step-5",
-            "name": "CCG Step 5",
+            "id": "zai-org/GLM-5.4",
+            "name": "CCG GLM-5.4",
             "api": "openai-completions",
             "reasoning": true,
             "input": [

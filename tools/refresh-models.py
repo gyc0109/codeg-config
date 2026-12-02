@@ -14,7 +14,7 @@ ARK = json.load(open('/root/codeg-work/ark_ok.json'))
 CHAT, RESP = OG['chat'], OG['resp']
 CCHAT, CCRESP = CC['chat_ok'], CC['resp_ok']
 DS = ['deepseek-flash', 'deepseek-v4-pro']
-OCG_FREE = 'beam-free'                      # longcat-2.5-preview-free 2026-10-24 下线（429 Endpoint unavailable）
+OCG_FREE = 'beam-contributor'               # beam-free 2026-12-03 废弃（ModelDeprecated，官方指向 beam-contributor）
 CC_FREE = 'stealth/glyph-cluster:free'      # 新的免费 stealth 模型（space-bunny-alpha 已下线）
 
 META = json.load(open('/root/codeg-work/ocg_meta.json'))

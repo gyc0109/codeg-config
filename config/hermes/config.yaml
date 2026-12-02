@@ -1,10 +1,10 @@
-provider: custom:ocg-beam-free
-model: beam-free
+provider: custom:ocg-beam-contributor
+model: beam-contributor
 custom_providers:
-- name: OCG beam-free
+- name: OCG Beam Contributor
   base_url: http://127.0.0.1:8899/v1
   api_key: local
-  model: beam-free
+  model: beam-contributor
 - name: OCG DeepSeek V4 Pro (New)
   base_url: http://127.0.0.1:8899/v1
   api_key: local
@@ -145,6 +145,10 @@ custom_providers:
   base_url: https://api.commandcode.ai/provider/v1
   api_key: ${COMMANDCODE_API_KEY}
   model: Qwen/Qwen4-Max
+- name: CCG Ergo 1.0
+  base_url: https://api.commandcode.ai/provider/v1
+  api_key: ${COMMANDCODE_API_KEY}
+  model: amazon/ergo-1.0
 - name: CCG DeepSeek V4 Flash (latest)
   base_url: https://api.commandcode.ai/provider/v1
   api_key: ${COMMANDCODE_API_KEY}
@@ -273,6 +277,10 @@ custom_providers:
   base_url: https://api.commandcode.ai/provider/v1
   api_key: ${COMMANDCODE_API_KEY}
   model: stepfun/Step-3.7-Flash
+- name: CCG Step 5
+  base_url: https://api.commandcode.ai/provider/v1
+  api_key: ${COMMANDCODE_API_KEY}
+  model: stepfun/Step-5
 - name: CCG Tencent Hy3
   base_url: https://api.commandcode.ai/provider/v1
   api_key: ${COMMANDCODE_API_KEY}
@@ -333,10 +341,10 @@ custom_providers:
   base_url: https://api.commandcode.ai/provider/v1
   api_key: ${COMMANDCODE_API_KEY}
   model: zai-org/GLM-5.3
-- name: CCG Step 5
+- name: CCG GLM-5.4
   base_url: https://api.commandcode.ai/provider/v1
   api_key: ${COMMANDCODE_API_KEY}
-  model: stepfun/Step-5
+  model: zai-org/GLM-5.4
 - name: DS deepseek-flash
   base_url: http://127.0.0.1:8896/v1
   api_key: local
