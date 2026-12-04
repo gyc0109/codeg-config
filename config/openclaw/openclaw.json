@@ -249,7 +249,7 @@
       "skillWorkshopPlugin": true,
       "skillLibraryToolSplit": true
     },
-    "lastTouchedVersion": "2026.11.11"
+    "lastTouchedVersion": "2026.11.12"
   },
   "gateway": {
     "mode": "local",
@@ -1601,6 +1601,48 @@
       },
       "xurl": {
         "enabled": false
+      }
+    }
+  },
+  "mcp": {
+    "servers": {
+      "next-ai-drawio": {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@next-ai-drawio/mcp-server"
+        ]
+      },
+      "mcp-server-browser": {
+        "command": "npx",
+        "args": [
+          "-y",
+          "mcp-server-browser"
+        ]
+      },
+      "mcp-server-commands": {
+        "command": "npx",
+        "args": [
+          "-y",
+          "mcp-server-commands"
+        ]
+      },
+      "browser-use": {
+        "command": "/root/.local/bin/uvx",
+        "args": [
+          "browser-use",
+          "--cli-mcp"
+        ],
+        "env": {
+          "ANONYMIZED_TELEMETRY": "false"
+        }
+      },
+      "excel-mcp-server": {
+        "command": "/root/.local/bin/uvx",
+        "args": [
+          "excel-mcp-server",
+          "stdio"
+        ]
       }
     }
   }
