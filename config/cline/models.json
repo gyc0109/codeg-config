@@ -77,32 +77,6 @@
             "streaming"
           ]
         },
-        "ocg/hy3": {
-          "id": "ocg/hy3",
-          "name": "OCG Hy3",
-          "contextWindow": 256000,
-          "maxTokens": 128000,
-          "supportsReasoning": true,
-          "supportsVision": true,
-          "supportsAttachments": true,
-          "capabilities": [
-            "tools",
-            "streaming"
-          ]
-        },
-        "ocg/hy4-preview": {
-          "id": "ocg/hy4-preview",
-          "name": "OCG Hy4 preview",
-          "contextWindow": 1024000,
-          "maxTokens": 64000,
-          "supportsReasoning": true,
-          "supportsVision": true,
-          "supportsAttachments": true,
-          "capabilities": [
-            "tools",
-            "streaming"
-          ]
-        },
         "ocg/kimi-k3": {
           "id": "ocg/kimi-k3",
           "name": "OCG Kimi K3",
@@ -1194,6 +1168,19 @@
             "tools",
             "streaming"
           ]
+        },
+        "ocg/subq-savant-1.4-free": {
+          "id": "ocg/subq-savant-1.4-free",
+          "name": "OCG Subq-Savant-1.4-Free",
+          "contextWindow": 262144,
+          "maxTokens": 131072,
+          "supportsReasoning": true,
+          "supportsVision": true,
+          "supportsAttachments": true,
+          "capabilities": [
+            "tools",
+            "streaming"
+          ]
         }
       },
       "discoveredModelIds": [
@@ -1202,8 +1189,6 @@
         "ocg/deepseek-v4.1-flash",
         "ocg/glm-5.3",
         "ocg/glm-5.3-flash",
-        "ocg/hy3",
-        "ocg/hy4-preview",
         "ocg/kimi-k3",
         "ocg/kimi-k3.1-pro",
         "ocg/longcat-2.5",
@@ -1287,7 +1272,8 @@
         "ark/doubao-seed-character-251128",
         "ark/doubao-seed-character-260628",
         "ark/glm-5-2-260617",
-        "ark/glm-5-3-flash-260828"
+        "ark/glm-5-3-flash-260828",
+        "ocg/subq-savant-1.4-free"
       ]
     }
   }

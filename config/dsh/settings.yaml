@@ -26,15 +26,9 @@ llm-pi-ai:
         - id: ocg/glm-5.3-flash
           name: OCG glm-5.3-flash
           contextWindow: 1000000
-        - id: ocg/hy3
-          name: OCG hy3
-          contextWindow: 256000
         - id: ocg/hy4
           name: OCG hy4
           contextWindow: 1048576
-        - id: ocg/hy4-preview
-          name: OCG hy4-preview
-          contextWindow: 1024000
         - id: ocg/iceman-contributor-free
           name: OCG iceman-contributor-free
           contextWindow: 262144
@@ -76,6 +70,9 @@ llm-pi-ai:
           contextWindow: 262144
         - id: ocg/step-5
           name: OCG step-5
+          contextWindow: 262144
+        - id: ocg/subq-savant-1.4-free
+          name: OCG subq-savant-1.4-free
           contextWindow: 262144
     ccg:
       displayName: Command Code GOAT
@@ -272,6 +269,9 @@ llm-pi-ai:
         - id: ccg/zai-org/GLM-5.4
           name: CCG zai-org/GLM-5.4
           contextWindow: 1000000
+        - id: ccg/stealth/tinsel-alpha:free
+          name: CCG stealth/tinsel-alpha:free
+          contextWindow: 1048576
     ds:
       displayName: DeepSeek Official
       api: openai-completions

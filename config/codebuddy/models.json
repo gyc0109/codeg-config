@@ -61,32 +61,12 @@
       "supportsImages": true
     },
     {
-      "id": "ocg/hy3",
-      "name": "OCG Hy3",
-      "url": "http://127.0.0.1:4000/v1",
-      "apiKey": "local",
-      "maxInputTokens": 256000,
-      "maxOutputTokens": 128000,
-      "supportsReasoning": true,
-      "supportsImages": true
-    },
-    {
       "id": "ocg/hy4",
       "name": "OCG Hy4",
       "url": "http://127.0.0.1:4000/v1",
       "apiKey": "local",
       "maxInputTokens": 1048576,
       "maxOutputTokens": 65536,
-      "supportsReasoning": true,
-      "supportsImages": true
-    },
-    {
-      "id": "ocg/hy4-preview",
-      "name": "OCG Hy4 preview",
-      "url": "http://127.0.0.1:4000/v1",
-      "apiKey": "local",
-      "maxInputTokens": 1024000,
-      "maxOutputTokens": 64000,
       "supportsReasoning": true,
       "supportsImages": true
     },
@@ -223,6 +203,16 @@
     {
       "id": "ocg/step-5",
       "name": "OCG step-5",
+      "url": "http://127.0.0.1:4000/v1",
+      "apiKey": "local",
+      "maxInputTokens": 262144,
+      "maxOutputTokens": 131072,
+      "supportsReasoning": true,
+      "supportsImages": true
+    },
+    {
+      "id": "ocg/subq-savant-1.4-free",
+      "name": "OCG subq-savant-1.4-free",
       "url": "http://127.0.0.1:4000/v1",
       "apiKey": "local",
       "maxInputTokens": 262144,
@@ -861,6 +851,16 @@
       "supportsImages": true
     },
     {
+      "id": "ccg/stealth/tinsel-alpha:free",
+      "name": "CCG Tinsel Alpha",
+      "url": "http://127.0.0.1:4000/v1",
+      "apiKey": "local",
+      "maxInputTokens": 1048576,
+      "maxOutputTokens": 131072,
+      "supportsReasoning": true,
+      "supportsImages": true
+    },
+    {
       "id": "ds/deepseek-flash",
       "name": "DS deepseek-flash",
       "url": "http://127.0.0.1:4000/v1",
@@ -1028,9 +1028,7 @@
     "ocg/gemini-4-argon",
     "ocg/glm-5.3",
     "ocg/glm-5.3-flash",
-    "ocg/hy3",
     "ocg/hy4",
-    "ocg/hy4-preview",
     "ocg/iceman-contributor-free",
     "ocg/kimi-k3",
     "ocg/kimi-k3.1-pro",
@@ -1045,6 +1043,7 @@
     "ocg/qwen4-max",
     "ocg/hy4-flash",
     "ocg/step-5",
+    "ocg/subq-savant-1.4-free",
     "ccg/MiniMaxAI/MiniMax-M2.5",
     "ccg/MiniMaxAI/MiniMax-M3",
     "ccg/Qwen/Qwen3.6-Plus",
@@ -1108,6 +1107,7 @@
     "ccg/zai-org/GLM-5.2-Fast",
     "ccg/zai-org/GLM-5.3",
     "ccg/zai-org/GLM-5.4",
+    "ccg/stealth/tinsel-alpha:free",
     "ds/deepseek-flash",
     "ds/deepseek-v4-pro",
     "ark/deepseek-v4-1-flash-260910",

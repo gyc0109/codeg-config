@@ -1,4 +1,3 @@
-provider: custom:ocg-beam-contributor
 model: beam-contributor
 custom_providers:
 - name: OCG Beam Contributor
@@ -25,18 +24,10 @@ custom_providers:
   base_url: http://127.0.0.1:8899/v1
   api_key: local
   model: glm-5.3-flash
-- name: OCG Hy3
-  base_url: http://127.0.0.1:8899/v1
-  api_key: local
-  model: hy3
 - name: OCG Hy4
   base_url: http://127.0.0.1:8899/v1
   api_key: local
   model: hy4
-- name: OCG Hy4 preview
-  base_url: http://127.0.0.1:8899/v1
-  api_key: local
-  model: hy4-preview
 - name: OCG iceman-contributor-free
   base_url: http://127.0.0.1:8899/v1
   api_key: local
@@ -93,6 +84,10 @@ custom_providers:
   base_url: http://127.0.0.1:8899/v1
   api_key: local
   model: step-5
+- name: OCG subq-savant-1.4-free
+  base_url: http://127.0.0.1:8899/v1
+  api_key: local
+  model: subq-savant-1.4-free
 - name: CCG MiniMax M2.5
   base_url: https://api.commandcode.ai/provider/v1
   api_key: ${COMMANDCODE_API_KEY}
@@ -345,6 +340,10 @@ custom_providers:
   base_url: https://api.commandcode.ai/provider/v1
   api_key: ${COMMANDCODE_API_KEY}
   model: zai-org/GLM-5.4
+- name: CCG Tinsel Alpha
+  base_url: https://api.commandcode.ai/provider/v1
+  api_key: ${COMMANDCODE_API_KEY}
+  model: stealth/tinsel-alpha:free
 - name: DS deepseek-flash
   base_url: http://127.0.0.1:8896/v1
   api_key: local
@@ -417,3 +416,42 @@ plugins:
 _default_plugins_installed:
 - qqbot
 - weixin
+_config_version: 56
+mcp_servers:
+  next-ai-drawio:
+    command: npx
+    args:
+    - '@next-ai-drawio/mcp-server'
+    connect_timeout: 45.0
+    enabled: false
+  mcp-server-browser:
+    command: npx
+    args:
+    - mcp-server-browser
+    connect_timeout: 45.0
+    enabled: false
+  mcp-server-commands:
+    command: npx
+    args:
+    - mcp-server-commands
+    connect_timeout: 45.0
+    enabled: false
+  browser-use:
+    command: /root/.local/bin/uvx
+    args:
+    - --cli-mcp
+    connect_timeout: 45.0
+    enabled: false
+  excel-mcp-server:
+    command: /root/.local/bin/uvx
+    args:
+    - stdio
+    connect_timeout: 45.0
+    enabled: false
+  rea:
+    command: npx
+    args:
+    - -y
+    - rea-agents@7.0.0
+    - mcp
+provider: custom:ocg-beam-contributor

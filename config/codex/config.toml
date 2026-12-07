@@ -19,3 +19,28 @@ name = "Command Code GOAT"
 base_url = "https://api.commandcode.ai/provider/v1"
 experimental_bearer_token = "${COMMANDCODE_API_KEY}"
 wire_api = "responses"
+
+[mcp_servers.next-ai-drawio]
+command = "npx"
+args = ["-y", "@next-ai-drawio/mcp-server"]
+
+[mcp_servers.mcp-server-browser]
+command = "npx"
+args = ["-y", "mcp-server-browser"]
+
+[mcp_servers.mcp-server-commands]
+command = "npx"
+args = ["-y", "mcp-server-commands"]
+
+[mcp_servers.browser-use]
+command = "/root/.local/bin/uvx"
+args = ["browser-use", "--cli-mcp"]
+env = { ANONYMIZED_TELEMETRY = "false" }
+
+[mcp_servers.excel-mcp-server]
+command = "/root/.local/bin/uvx"
+args = ["excel-mcp-server", "stdio"]
+
+[mcp_servers.rea]
+command = "npx"
+args = ["-y", "rea-agents@7.0.0", "mcp"]

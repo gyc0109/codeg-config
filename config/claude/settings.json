@@ -10,5 +10,8 @@
     "ANTHROPIC_MODEL": "ocg/glm-5.3-flash",
     "ANTHROPIC_CUSTOM_MODEL_OPTION_DESCRIPTION": "OpenCode GO · 备用均衡模型",
     "ANTHROPIC_CUSTOM_MODEL_OPTION_NAME": "OCG GPT-6 Luna"
+  },
+  "enabledPlugins": {
+    "rea@local": true
   }
 }

@@ -55,20 +55,10 @@ provider = "opencode-go"
 model = "glm-5.3-flash"
 max_context_size = 1000000
 
-[models."ocg/hy3"]
-provider = "opencode-go"
-model = "hy3"
-max_context_size = 256000
-
 [models."ocg/hy4"]
 provider = "opencode-go"
 model = "hy4"
 max_context_size = 1048576
-
-[models."ocg/hy4-preview"]
-provider = "opencode-go"
-model = "hy4-preview"
-max_context_size = 1024000
 
 [models."ocg/iceman-contributor-free"]
 provider = "opencode-go"
@@ -138,6 +128,11 @@ max_context_size = 262144
 [models."ocg/step-5"]
 provider = "opencode-go"
 model = "step-5"
+max_context_size = 262144
+
+[models."ocg/subq-savant-1.4-free"]
+provider = "opencode-go"
+model = "subq-savant-1.4-free"
 max_context_size = 262144
 
 [models."ccg/MiniMaxAI/MiniMax-M2.5"]
@@ -454,6 +449,11 @@ max_context_size = 1000000
 provider = "commandcode"
 model = "zai-org/GLM-5.4"
 max_context_size = 1000000
+
+[models."ccg/stealth/tinsel-alpha:free"]
+provider = "commandcode"
+model = "stealth/tinsel-alpha:free"
+max_context_size = 1048576
 
 [models."ds/deepseek-flash"]
 provider = "deepseek"
