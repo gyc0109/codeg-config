@@ -29,6 +29,9 @@ llm-pi-ai:
         - id: ocg/hy4
           name: OCG hy4
           contextWindow: 1048576
+        - id: ocg/hy4-flash
+          name: OCG hy4-flash
+          contextWindow: 262144
         - id: ocg/iceman-contributor-free
           name: OCG iceman-contributor-free
           contextWindow: 262144
@@ -53,6 +56,9 @@ llm-pi-ai:
         - id: ocg/minimax-m3.1-flash
           name: OCG minimax-m3.1-flash
           contextWindow: 262144
+        - id: ocg/muse-ember-1.1-free
+          name: OCG muse-ember-1.1-free
+          contextWindow: 1048576
         - id: ocg/qwen3.7-plus
           name: OCG qwen3.7-plus
           contextWindow: 1000000
@@ -64,9 +70,6 @@ llm-pi-ai:
           contextWindow: 1000000
         - id: ocg/qwen4-max
           name: OCG qwen4-max
-          contextWindow: 262144
-        - id: ocg/hy4-flash
-          name: OCG hy4-flash
           contextWindow: 262144
         - id: ocg/step-5
           name: OCG step-5
@@ -164,6 +167,12 @@ llm-pi-ai:
         - id: ccg/meituan/LongCat-2.0
           name: CCG meituan/LongCat-2.0
           contextWindow: 1048576
+        - id: ccg/meta/muse-ember-1.1
+          name: CCG meta/muse-ember-1.1
+          contextWindow: 1048576
+        - id: ccg/meta/muse-ember-1.1:free
+          name: CCG meta/muse-ember-1.1:free
+          contextWindow: 1048576
         - id: ccg/meta/muse-spark-1.2
           name: CCG meta/muse-spark-1.2
           contextWindow: 1048576
@@ -212,6 +221,9 @@ llm-pi-ai:
         - id: ccg/ornith/ornith-1.5-122b
           name: CCG ornith/ornith-1.5-122b
           contextWindow: 262144
+        - id: ccg/stealth/crux-alpha:free
+          name: CCG stealth/crux-alpha:free
+          contextWindow: 1048576
         - id: ccg/stealth/glyph-cluster:free
           name: CCG stealth/glyph-cluster:free
           contextWindow: 256000
@@ -221,6 +233,9 @@ llm-pi-ai:
         - id: ccg/stepfun/Step-5
           name: CCG stepfun/Step-5
           contextWindow: 1000000
+        - id: ccg/subquadratic/subq-savant-1.4:free
+          name: CCG subquadratic/subq-savant-1.4:free
+          contextWindow: 4194304
         - id: ccg/tencent/hy3-paid
           name: CCG tencent/hy3-paid
           contextWindow: 262144
@@ -269,9 +284,6 @@ llm-pi-ai:
         - id: ccg/zai-org/GLM-5.4
           name: CCG zai-org/GLM-5.4
           contextWindow: 1000000
-        - id: ccg/stealth/tinsel-alpha:free
-          name: CCG stealth/tinsel-alpha:free
-          contextWindow: 1048576
     ds:
       displayName: DeepSeek Official
       api: openai-completions

@@ -28,6 +28,10 @@ custom_providers:
   base_url: http://127.0.0.1:8899/v1
   api_key: local
   model: hy4
+- name: OCG hy4-flash
+  base_url: http://127.0.0.1:8899/v1
+  api_key: local
+  model: hy4-flash
 - name: OCG iceman-contributor-free
   base_url: http://127.0.0.1:8899/v1
   api_key: local
@@ -60,6 +64,10 @@ custom_providers:
   base_url: http://127.0.0.1:8899/v1
   api_key: local
   model: minimax-m3.1-flash
+- name: OCG Muse Ember 1.1 Free
+  base_url: http://127.0.0.1:8899/v1
+  api_key: local
+  model: muse-ember-1.1-free
 - name: OCG Qwen3.7 Plus
   base_url: http://127.0.0.1:8899/v1
   api_key: local
@@ -76,10 +84,6 @@ custom_providers:
   base_url: http://127.0.0.1:8899/v1
   api_key: local
   model: qwen4-max
-- name: OCG hy4-flash
-  base_url: http://127.0.0.1:8899/v1
-  api_key: local
-  model: hy4-flash
 - name: OCG step-5
   base_url: http://127.0.0.1:8899/v1
   api_key: local
@@ -200,6 +204,14 @@ custom_providers:
   base_url: https://api.commandcode.ai/provider/v1
   api_key: ${COMMANDCODE_API_KEY}
   model: meituan/LongCat-2.0
+- name: CCG Muse Ember 1.1
+  base_url: https://api.commandcode.ai/provider/v1
+  api_key: ${COMMANDCODE_API_KEY}
+  model: meta/muse-ember-1.1
+- name: CCG Muse Ember 1.1
+  base_url: https://api.commandcode.ai/provider/v1
+  api_key: ${COMMANDCODE_API_KEY}
+  model: meta/muse-ember-1.1:free
 - name: CCG Muse Spark 1.2
   base_url: https://api.commandcode.ai/provider/v1
   api_key: ${COMMANDCODE_API_KEY}
@@ -264,6 +276,10 @@ custom_providers:
   base_url: https://api.commandcode.ai/provider/v1
   api_key: ${COMMANDCODE_API_KEY}
   model: ornith/ornith-1.5-122b
+- name: CCG Crux Alpha
+  base_url: https://api.commandcode.ai/provider/v1
+  api_key: ${COMMANDCODE_API_KEY}
+  model: stealth/crux-alpha:free
 - name: CCG Glyph Cluster
   base_url: https://api.commandcode.ai/provider/v1
   api_key: ${COMMANDCODE_API_KEY}
@@ -276,6 +292,10 @@ custom_providers:
   base_url: https://api.commandcode.ai/provider/v1
   api_key: ${COMMANDCODE_API_KEY}
   model: stepfun/Step-5
+- name: CCG SubQ Savant 1.4
+  base_url: https://api.commandcode.ai/provider/v1
+  api_key: ${COMMANDCODE_API_KEY}
+  model: subquadratic/subq-savant-1.4:free
 - name: CCG Tencent Hy3
   base_url: https://api.commandcode.ai/provider/v1
   api_key: ${COMMANDCODE_API_KEY}
@@ -340,10 +360,6 @@ custom_providers:
   base_url: https://api.commandcode.ai/provider/v1
   api_key: ${COMMANDCODE_API_KEY}
   model: zai-org/GLM-5.4
-- name: CCG Tinsel Alpha
-  base_url: https://api.commandcode.ai/provider/v1
-  api_key: ${COMMANDCODE_API_KEY}
-  model: stealth/tinsel-alpha:free
 - name: DS deepseek-flash
   base_url: http://127.0.0.1:8896/v1
   api_key: local

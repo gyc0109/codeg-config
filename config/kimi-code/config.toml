@@ -60,6 +60,11 @@ provider = "opencode-go"
 model = "hy4"
 max_context_size = 1048576
 
+[models."ocg/hy4-flash"]
+provider = "opencode-go"
+model = "hy4-flash"
+max_context_size = 262144
+
 [models."ocg/iceman-contributor-free"]
 provider = "opencode-go"
 model = "iceman-contributor-free"
@@ -100,6 +105,11 @@ provider = "opencode-go"
 model = "minimax-m3.1-flash"
 max_context_size = 262144
 
+[models."ocg/muse-ember-1.1-free"]
+provider = "opencode-go"
+model = "muse-ember-1.1-free"
+max_context_size = 1048576
+
 [models."ocg/qwen3.7-plus"]
 provider = "opencode-go"
 model = "qwen3.7-plus"
@@ -118,11 +128,6 @@ max_context_size = 1000000
 [models."ocg/qwen4-max"]
 provider = "opencode-go"
 model = "qwen4-max"
-max_context_size = 262144
-
-[models."ocg/hy4-flash"]
-provider = "opencode-go"
-model = "hy4-flash"
 max_context_size = 262144
 
 [models."ocg/step-5"]
@@ -275,6 +280,16 @@ provider = "commandcode"
 model = "meituan/LongCat-2.0"
 max_context_size = 1048576
 
+[models."ccg/meta/muse-ember-1.1"]
+provider = "commandcode"
+model = "meta/muse-ember-1.1"
+max_context_size = 1048576
+
+[models."ccg/meta/muse-ember-1.1:free"]
+provider = "commandcode"
+model = "meta/muse-ember-1.1:free"
+max_context_size = 1048576
+
 [models."ccg/meta/muse-spark-1.2"]
 provider = "commandcode"
 model = "meta/muse-spark-1.2"
@@ -355,6 +370,11 @@ provider = "commandcode"
 model = "ornith/ornith-1.5-122b"
 max_context_size = 262144
 
+[models."ccg/stealth/crux-alpha:free"]
+provider = "commandcode"
+model = "stealth/crux-alpha:free"
+max_context_size = 1048576
+
 [models."ccg/stealth/glyph-cluster:free"]
 provider = "commandcode"
 model = "stealth/glyph-cluster:free"
@@ -369,6 +389,11 @@ max_context_size = 256000
 provider = "commandcode"
 model = "stepfun/Step-5"
 max_context_size = 1000000
+
+[models."ccg/subquadratic/subq-savant-1.4:free"]
+provider = "commandcode"
+model = "subquadratic/subq-savant-1.4:free"
+max_context_size = 4194304
 
 [models."ccg/tencent/hy3-paid"]
 provider = "commandcode"
@@ -449,11 +474,6 @@ max_context_size = 1000000
 provider = "commandcode"
 model = "zai-org/GLM-5.4"
 max_context_size = 1000000
-
-[models."ccg/stealth/tinsel-alpha:free"]
-provider = "commandcode"
-model = "stealth/tinsel-alpha:free"
-max_context_size = 1048576
 
 [models."ds/deepseek-flash"]
 provider = "deepseek"

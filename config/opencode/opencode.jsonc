@@ -112,6 +112,12 @@
           "contextWindow": 1048576,
           "maxTokens": 65536
         },
+        "hy4-flash": {
+          "name": "OCG hy4-flash",
+          "id": "hy4-flash",
+          "contextWindow": 262144,
+          "maxTokens": 131072
+        },
         "iceman-contributor-free": {
           "name": "OCG iceman-contributor-free",
           "id": "iceman-contributor-free",
@@ -160,6 +166,12 @@
           "contextWindow": 262144,
           "maxTokens": 131072
         },
+        "muse-ember-1.1-free": {
+          "name": "OCG Muse Ember 1.1 Free",
+          "id": "muse-ember-1.1-free",
+          "contextWindow": 1048576,
+          "maxTokens": 131072
+        },
         "qwen3.7-plus": {
           "name": "OCG Qwen3.7 Plus",
           "id": "qwen3.7-plus",
@@ -181,12 +193,6 @@
         "qwen4-max": {
           "name": "OCG qwen4-max",
           "id": "qwen4-max",
-          "contextWindow": 262144,
-          "maxTokens": 131072
-        },
-        "hy4-flash": {
-          "name": "OCG hy4-flash",
-          "id": "hy4-flash",
           "contextWindow": 262144,
           "maxTokens": 131072
         },
@@ -380,6 +386,18 @@
           "contextWindow": 1048576,
           "maxTokens": 131072
         },
+        "meta/muse-ember-1.1": {
+          "name": "CCG Muse Ember 1.1",
+          "id": "meta/muse-ember-1.1",
+          "contextWindow": 1048576,
+          "maxTokens": 131072
+        },
+        "meta/muse-ember-1.1:free": {
+          "name": "CCG Muse Ember 1.1",
+          "id": "meta/muse-ember-1.1:free",
+          "contextWindow": 1048576,
+          "maxTokens": 131072
+        },
         "meta/muse-spark-1.2": {
           "name": "CCG Muse Spark 1.2",
           "id": "meta/muse-spark-1.2",
@@ -476,6 +494,12 @@
           "contextWindow": 262144,
           "maxTokens": 131072
         },
+        "stealth/crux-alpha:free": {
+          "name": "CCG Crux Alpha",
+          "id": "stealth/crux-alpha:free",
+          "contextWindow": 1048576,
+          "maxTokens": 131072
+        },
         "stealth/glyph-cluster:free": {
           "name": "CCG Glyph Cluster",
           "id": "stealth/glyph-cluster:free",
@@ -492,6 +516,12 @@
           "name": "CCG Step 5",
           "id": "stepfun/Step-5",
           "contextWindow": 1000000,
+          "maxTokens": 131072
+        },
+        "subquadratic/subq-savant-1.4:free": {
+          "name": "CCG SubQ Savant 1.4",
+          "id": "subquadratic/subq-savant-1.4:free",
+          "contextWindow": 4194304,
           "maxTokens": 131072
         },
         "tencent/hy3-paid": {
@@ -588,12 +618,6 @@
           "name": "CCG GLM-5.4",
           "id": "zai-org/GLM-5.4",
           "contextWindow": 1000000,
-          "maxTokens": 131072
-        },
-        "stealth/tinsel-alpha:free": {
-          "name": "CCG Tinsel Alpha",
-          "id": "stealth/tinsel-alpha:free",
-          "contextWindow": 1048576,
           "maxTokens": 131072
         }
       }

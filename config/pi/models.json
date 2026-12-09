@@ -147,6 +147,26 @@
           }
         },
         {
+          "id": "hy4-flash",
+          "name": "OCG hy4-flash",
+          "provider": "ocg",
+          "baseUrl": "http://127.0.0.1:8899/v1",
+          "api": "openai-completions",
+          "reasoning": true,
+          "input": [
+            "text",
+            "image"
+          ],
+          "contextWindow": 262144,
+          "maxTokens": 131072,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          }
+        },
+        {
           "id": "iceman-contributor-free",
           "name": "OCG iceman-contributor-free",
           "provider": "ocg",
@@ -307,6 +327,26 @@
           }
         },
         {
+          "id": "muse-ember-1.1-free",
+          "name": "OCG Muse Ember 1.1 Free",
+          "provider": "ocg",
+          "baseUrl": "http://127.0.0.1:8899/v1",
+          "api": "openai-completions",
+          "reasoning": true,
+          "input": [
+            "text",
+            "image"
+          ],
+          "contextWindow": 1048576,
+          "maxTokens": 131072,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          }
+        },
+        {
           "id": "qwen3.7-plus",
           "name": "OCG Qwen3.7 Plus",
           "provider": "ocg",
@@ -369,26 +409,6 @@
         {
           "id": "qwen4-max",
           "name": "OCG qwen4-max",
-          "provider": "ocg",
-          "baseUrl": "http://127.0.0.1:8899/v1",
-          "api": "openai-completions",
-          "reasoning": true,
-          "input": [
-            "text",
-            "image"
-          ],
-          "contextWindow": 262144,
-          "maxTokens": 131072,
-          "cost": {
-            "input": 0,
-            "output": 0,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          }
-        },
-        {
-          "id": "hy4-flash",
-          "name": "OCG hy4-flash",
           "provider": "ocg",
           "baseUrl": "http://127.0.0.1:8899/v1",
           "api": "openai-completions",
@@ -1015,6 +1035,46 @@
           }
         },
         {
+          "id": "meta/muse-ember-1.1",
+          "name": "CCG Muse Ember 1.1",
+          "provider": "ccg",
+          "baseUrl": "https://api.commandcode.ai/provider/v1",
+          "api": "openai-completions",
+          "reasoning": true,
+          "input": [
+            "text",
+            "image"
+          ],
+          "contextWindow": 1048576,
+          "maxTokens": 131072,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          }
+        },
+        {
+          "id": "meta/muse-ember-1.1:free",
+          "name": "CCG Muse Ember 1.1",
+          "provider": "ccg",
+          "baseUrl": "https://api.commandcode.ai/provider/v1",
+          "api": "openai-completions",
+          "reasoning": true,
+          "input": [
+            "text",
+            "image"
+          ],
+          "contextWindow": 1048576,
+          "maxTokens": 131072,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          }
+        },
+        {
           "id": "meta/muse-spark-1.2",
           "name": "CCG Muse Spark 1.2",
           "provider": "ccg",
@@ -1335,6 +1395,26 @@
           }
         },
         {
+          "id": "stealth/crux-alpha:free",
+          "name": "CCG Crux Alpha",
+          "provider": "ccg",
+          "baseUrl": "https://api.commandcode.ai/provider/v1",
+          "api": "openai-completions",
+          "reasoning": true,
+          "input": [
+            "text",
+            "image"
+          ],
+          "contextWindow": 1048576,
+          "maxTokens": 131072,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          }
+        },
+        {
           "id": "stealth/glyph-cluster:free",
           "name": "CCG Glyph Cluster",
           "provider": "ccg",
@@ -1386,6 +1466,26 @@
             "image"
           ],
           "contextWindow": 1000000,
+          "maxTokens": 131072,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          }
+        },
+        {
+          "id": "subquadratic/subq-savant-1.4:free",
+          "name": "CCG SubQ Savant 1.4",
+          "provider": "ccg",
+          "baseUrl": "https://api.commandcode.ai/provider/v1",
+          "api": "openai-completions",
+          "reasoning": true,
+          "input": [
+            "text",
+            "image"
+          ],
+          "contextWindow": 4194304,
           "maxTokens": 131072,
           "cost": {
             "input": 0,
@@ -1706,26 +1806,6 @@
             "image"
           ],
           "contextWindow": 1000000,
-          "maxTokens": 131072,
-          "cost": {
-            "input": 0,
-            "output": 0,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          }
-        },
-        {
-          "id": "stealth/tinsel-alpha:free",
-          "name": "CCG Tinsel Alpha",
-          "provider": "ccg",
-          "baseUrl": "https://api.commandcode.ai/provider/v1",
-          "api": "openai-completions",
-          "reasoning": true,
-          "input": [
-            "text",
-            "image"
-          ],
-          "contextWindow": 1048576,
           "maxTokens": 131072,
           "cost": {
             "input": 0,
