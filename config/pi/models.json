@@ -1475,26 +1475,6 @@
           }
         },
         {
-          "id": "subquadratic/subq-savant-1.4:free",
-          "name": "CCG SubQ Savant 1.4",
-          "provider": "ccg",
-          "baseUrl": "https://api.commandcode.ai/provider/v1",
-          "api": "openai-completions",
-          "reasoning": true,
-          "input": [
-            "text",
-            "image"
-          ],
-          "contextWindow": 4194304,
-          "maxTokens": 131072,
-          "cost": {
-            "input": 0,
-            "output": 0,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          }
-        },
-        {
           "id": "tencent/hy3-paid",
           "name": "CCG Tencent Hy3",
           "provider": "ccg",

@@ -390,11 +390,6 @@ provider = "commandcode"
 model = "stepfun/Step-5"
 max_context_size = 1000000
 
-[models."ccg/subquadratic/subq-savant-1.4:free"]
-provider = "commandcode"
-model = "subquadratic/subq-savant-1.4:free"
-max_context_size = 4194304
-
 [models."ccg/tencent/hy3-paid"]
 provider = "commandcode"
 model = "tencent/hy3-paid"

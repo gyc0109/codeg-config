@@ -75,7 +75,6 @@
         "ccg/stealth/glyph-cluster:free": {},
         "ccg/stepfun/Step-3.7-Flash": {},
         "ccg/stepfun/Step-5": {},
-        "ccg/subquadratic/subq-savant-1.4:free": {},
         "ccg/tencent/hy3-paid": {},
         "ccg/tencent/hy4-flash": {},
         "ccg/tencent/hy4-preview": {},
@@ -184,7 +183,6 @@
           "ccg/stealth/glyph-cluster:free",
           "ccg/stepfun/Step-3.7-Flash",
           "ccg/stepfun/Step-5",
-          "ccg/subquadratic/subq-savant-1.4:free",
           "ccg/tencent/hy3-paid",
           "ccg/tencent/hy4-flash",
           "ccg/tencent/hy4-preview",
@@ -1154,18 +1152,6 @@
               "image"
             ],
             "contextWindow": 1000000,
-            "maxTokens": 131072
-          },
-          {
-            "id": "subquadratic/subq-savant-1.4:free",
-            "name": "CCG SubQ Savant 1.4",
-            "api": "openai-completions",
-            "reasoning": true,
-            "input": [
-              "text",
-              "image"
-            ],
-            "contextWindow": 4194304,
             "maxTokens": 131072
           },
           {

@@ -54,7 +54,7 @@
         "command": [
           "npx",
           "-y",
-          "rea-agents@7.0.0",
+          "rea-agents@7.1.0",
           "mcp"
         ]
       }
@@ -516,12 +516,6 @@
           "name": "CCG Step 5",
           "id": "stepfun/Step-5",
           "contextWindow": 1000000,
-          "maxTokens": 131072
-        },
-        "subquadratic/subq-savant-1.4:free": {
-          "name": "CCG SubQ Savant 1.4",
-          "id": "subquadratic/subq-savant-1.4:free",
-          "contextWindow": 4194304,
           "maxTokens": 131072
         },
         "tencent/hy3-paid": {

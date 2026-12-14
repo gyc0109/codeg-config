@@ -233,9 +233,6 @@ llm-pi-ai:
         - id: ccg/stepfun/Step-5
           name: CCG stepfun/Step-5
           contextWindow: 1000000
-        - id: ccg/subquadratic/subq-savant-1.4:free
-          name: CCG subquadratic/subq-savant-1.4:free
-          contextWindow: 4194304
         - id: ccg/tencent/hy3-paid
           name: CCG tencent/hy3-paid
           contextWindow: 262144

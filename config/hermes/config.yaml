@@ -292,10 +292,6 @@ custom_providers:
   base_url: https://api.commandcode.ai/provider/v1
   api_key: ${COMMANDCODE_API_KEY}
   model: stepfun/Step-5
-- name: CCG SubQ Savant 1.4
-  base_url: https://api.commandcode.ai/provider/v1
-  api_key: ${COMMANDCODE_API_KEY}
-  model: subquadratic/subq-savant-1.4:free
 - name: CCG Tencent Hy3
   base_url: https://api.commandcode.ai/provider/v1
   api_key: ${COMMANDCODE_API_KEY}
@@ -426,13 +422,17 @@ custom_providers:
   model: glm-5-3-flash-260828
 plugins:
   enabled:
+  - google
+  - hermes-mobile-app-connector
   - qqbot
   - weixin
   disabled: []
 _default_plugins_installed:
+- google
+- hermes-mobile-app-connector
 - qqbot
 - weixin
-_config_version: 56
+_config_version: 57
 mcp_servers:
   next-ai-drawio:
     command: npx
@@ -468,6 +468,6 @@ mcp_servers:
     command: npx
     args:
     - -y
-    - rea-agents@7.0.0
+    - rea-agents@7.1.0
     - mcp
 provider: custom:ocg-beam-contributor
