@@ -285,11 +285,6 @@ provider = "commandcode"
 model = "meta/muse-ember-1.1"
 max_context_size = 1048576
 
-[models."ccg/meta/muse-ember-1.1:free"]
-provider = "commandcode"
-model = "meta/muse-ember-1.1:free"
-max_context_size = 1048576
-
 [models."ccg/meta/muse-spark-1.2"]
 provider = "commandcode"
 model = "meta/muse-spark-1.2"

@@ -54,7 +54,6 @@
         "ccg/inclusionai/ling-3.1-flash-1019": {},
         "ccg/meituan/LongCat-2.0": {},
         "ccg/meta/muse-ember-1.1": {},
-        "ccg/meta/muse-ember-1.1:free": {},
         "ccg/meta/muse-spark-1.2": {},
         "ccg/meta/muse-spark-1.2-contributor": {},
         "ccg/meta/muse-spark-1.3": {},
@@ -162,7 +161,6 @@
           "ccg/inclusionai/ling-3.1-flash-1019",
           "ccg/meituan/LongCat-2.0",
           "ccg/meta/muse-ember-1.1",
-          "ccg/meta/muse-ember-1.1:free",
           "ccg/meta/muse-spark-1.2",
           "ccg/meta/muse-spark-1.2-contributor",
           "ccg/meta/muse-spark-1.3",
@@ -892,18 +890,6 @@
           },
           {
             "id": "meta/muse-ember-1.1",
-            "name": "CCG Muse Ember 1.1",
-            "api": "openai-completions",
-            "reasoning": true,
-            "input": [
-              "text",
-              "image"
-            ],
-            "contextWindow": 1048576,
-            "maxTokens": 131072
-          },
-          {
-            "id": "meta/muse-ember-1.1:free",
             "name": "CCG Muse Ember 1.1",
             "api": "openai-completions",
             "reasoning": true,

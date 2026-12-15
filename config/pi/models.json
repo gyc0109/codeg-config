@@ -1055,26 +1055,6 @@
           }
         },
         {
-          "id": "meta/muse-ember-1.1:free",
-          "name": "CCG Muse Ember 1.1",
-          "provider": "ccg",
-          "baseUrl": "https://api.commandcode.ai/provider/v1",
-          "api": "openai-completions",
-          "reasoning": true,
-          "input": [
-            "text",
-            "image"
-          ],
-          "contextWindow": 1048576,
-          "maxTokens": 131072,
-          "cost": {
-            "input": 0,
-            "output": 0,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          }
-        },
-        {
           "id": "meta/muse-spark-1.2",
           "name": "CCG Muse Spark 1.2",
           "provider": "ccg",

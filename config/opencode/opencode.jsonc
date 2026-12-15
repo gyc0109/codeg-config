@@ -392,12 +392,6 @@
           "contextWindow": 1048576,
           "maxTokens": 131072
         },
-        "meta/muse-ember-1.1:free": {
-          "name": "CCG Muse Ember 1.1",
-          "id": "meta/muse-ember-1.1:free",
-          "contextWindow": 1048576,
-          "maxTokens": 131072
-        },
         "meta/muse-spark-1.2": {
           "name": "CCG Muse Spark 1.2",
           "id": "meta/muse-spark-1.2",

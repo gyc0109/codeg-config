@@ -208,10 +208,6 @@ custom_providers:
   base_url: https://api.commandcode.ai/provider/v1
   api_key: ${COMMANDCODE_API_KEY}
   model: meta/muse-ember-1.1
-- name: CCG Muse Ember 1.1
-  base_url: https://api.commandcode.ai/provider/v1
-  api_key: ${COMMANDCODE_API_KEY}
-  model: meta/muse-ember-1.1:free
 - name: CCG Muse Spark 1.2
   base_url: https://api.commandcode.ai/provider/v1
   api_key: ${COMMANDCODE_API_KEY}

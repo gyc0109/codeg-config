@@ -170,9 +170,6 @@ llm-pi-ai:
         - id: ccg/meta/muse-ember-1.1
           name: CCG meta/muse-ember-1.1
           contextWindow: 1048576
-        - id: ccg/meta/muse-ember-1.1:free
-          name: CCG meta/muse-ember-1.1:free
-          contextWindow: 1048576
         - id: ccg/meta/muse-spark-1.2
           name: CCG meta/muse-spark-1.2
           contextWindow: 1048576
