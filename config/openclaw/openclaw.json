@@ -5,6 +5,7 @@
         "ocg/beam-contributor": {},
         "ocg/deepseek-v4-pro": {},
         "ocg/deepseek-v4.1-flash": {},
+        "ocg/deepseek-v4.1-flash-fast": {},
         "ocg/gemini-4-argon": {},
         "ocg/glm-5.3": {},
         "ocg/glm-5.3-flash": {},
@@ -18,7 +19,7 @@
         "ocg/mimo-v2.6-pro": {},
         "ocg/minimax-m3": {},
         "ocg/minimax-m3.1-flash": {},
-        "ocg/muse-ember-1.1-free": {},
+        "ocg/muse-ember-1.1": {},
         "ocg/qwen3.7-plus": {},
         "ocg/qwen3.8-flash": {},
         "ocg/qwen3.8-max": {},
@@ -74,6 +75,7 @@
         "ccg/stealth/glyph-cluster:free": {},
         "ccg/stepfun/Step-3.7-Flash": {},
         "ccg/stepfun/Step-5": {},
+        "ccg/subquadratic/subq-savant-1.4:free": {},
         "ccg/tencent/hy3-paid": {},
         "ccg/tencent/hy4-flash": {},
         "ccg/tencent/hy4-preview": {},
@@ -112,6 +114,7 @@
           "ocg/beam-contributor",
           "ocg/deepseek-v4-pro",
           "ocg/deepseek-v4.1-flash",
+          "ocg/deepseek-v4.1-flash-fast",
           "ocg/gemini-4-argon",
           "ocg/glm-5.3",
           "ocg/glm-5.3-flash",
@@ -125,7 +128,7 @@
           "ocg/mimo-v2.6-pro",
           "ocg/minimax-m3",
           "ocg/minimax-m3.1-flash",
-          "ocg/muse-ember-1.1-free",
+          "ocg/muse-ember-1.1",
           "ocg/qwen3.7-plus",
           "ocg/qwen3.8-flash",
           "ocg/qwen3.8-max",
@@ -181,6 +184,7 @@
           "ccg/stealth/glyph-cluster:free",
           "ccg/stepfun/Step-3.7-Flash",
           "ccg/stepfun/Step-5",
+          "ccg/subquadratic/subq-savant-1.4:free",
           "ccg/tencent/hy3-paid",
           "ccg/tencent/hy4-flash",
           "ccg/tencent/hy4-preview",
@@ -296,6 +300,18 @@
           {
             "id": "deepseek-v4.1-flash",
             "name": "OCG DeepSeek V4.1 Flash",
+            "api": "openai-completions",
+            "reasoning": true,
+            "input": [
+              "text",
+              "image"
+            ],
+            "contextWindow": 1000000,
+            "maxTokens": 384000
+          },
+          {
+            "id": "deepseek-v4.1-flash-fast",
+            "name": "OCG DeepSeek V4.1 Flash 1214 Fast",
             "api": "openai-completions",
             "reasoning": true,
             "input": [
@@ -462,8 +478,8 @@
             "maxTokens": 131072
           },
           {
-            "id": "muse-ember-1.1-free",
-            "name": "OCG Muse Ember 1.1 Free",
+            "id": "muse-ember-1.1",
+            "name": "OCG Muse Ember 1.1",
             "api": "openai-completions",
             "reasoning": true,
             "input": [
@@ -471,7 +487,7 @@
               "image"
             ],
             "contextWindow": 1048576,
-            "maxTokens": 131072
+            "maxTokens": 270000
           },
           {
             "id": "qwen3.7-plus",
@@ -1138,6 +1154,18 @@
               "image"
             ],
             "contextWindow": 1000000,
+            "maxTokens": 131072
+          },
+          {
+            "id": "subquadratic/subq-savant-1.4:free",
+            "name": "CCG SubQ Savant 1.4",
+            "api": "openai-completions",
+            "reasoning": true,
+            "input": [
+              "text",
+              "image"
+            ],
+            "contextWindow": 4194304,
             "maxTokens": 131072
           },
           {

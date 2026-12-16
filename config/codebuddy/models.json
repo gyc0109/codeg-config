@@ -31,6 +31,16 @@
       "supportsImages": true
     },
     {
+      "id": "ocg/deepseek-v4.1-flash-fast",
+      "name": "OCG DeepSeek V4.1 Flash 1214 Fast",
+      "url": "http://127.0.0.1:4000/v1",
+      "apiKey": "local",
+      "maxInputTokens": 1000000,
+      "maxOutputTokens": 384000,
+      "supportsReasoning": true,
+      "supportsImages": true
+    },
+    {
       "id": "ocg/gemini-4-argon",
       "name": "OCG gemini-4-argon",
       "url": "http://127.0.0.1:4000/v1",
@@ -161,12 +171,12 @@
       "supportsImages": true
     },
     {
-      "id": "ocg/muse-ember-1.1-free",
-      "name": "OCG Muse Ember 1.1 Free",
+      "id": "ocg/muse-ember-1.1",
+      "name": "OCG Muse Ember 1.1",
       "url": "http://127.0.0.1:4000/v1",
       "apiKey": "local",
       "maxInputTokens": 1048576,
-      "maxOutputTokens": 131072,
+      "maxOutputTokens": 270000,
       "supportsReasoning": true,
       "supportsImages": true
     },
@@ -721,6 +731,16 @@
       "supportsImages": true
     },
     {
+      "id": "ccg/subquadratic/subq-savant-1.4:free",
+      "name": "CCG SubQ Savant 1.4",
+      "url": "http://127.0.0.1:4000/v1",
+      "apiKey": "local",
+      "maxInputTokens": 4194304,
+      "maxOutputTokens": 131072,
+      "supportsReasoning": true,
+      "supportsImages": true
+    },
+    {
       "id": "ccg/tencent/hy3-paid",
       "name": "CCG Tencent Hy3",
       "url": "http://127.0.0.1:4000/v1",
@@ -1045,6 +1065,7 @@
     "ocg/beam-contributor",
     "ocg/deepseek-v4-pro",
     "ocg/deepseek-v4.1-flash",
+    "ocg/deepseek-v4.1-flash-fast",
     "ocg/gemini-4-argon",
     "ocg/glm-5.3",
     "ocg/glm-5.3-flash",
@@ -1058,7 +1079,7 @@
     "ocg/mimo-v2.6-pro",
     "ocg/minimax-m3",
     "ocg/minimax-m3.1-flash",
-    "ocg/muse-ember-1.1-free",
+    "ocg/muse-ember-1.1",
     "ocg/qwen3.7-plus",
     "ocg/qwen3.8-flash",
     "ocg/qwen3.8-max",
@@ -1114,6 +1135,7 @@
     "ccg/stealth/glyph-cluster:free",
     "ccg/stepfun/Step-3.7-Flash",
     "ccg/stepfun/Step-5",
+    "ccg/subquadratic/subq-savant-1.4:free",
     "ccg/tencent/hy3-paid",
     "ccg/tencent/hy4-flash",
     "ccg/tencent/hy4-preview",

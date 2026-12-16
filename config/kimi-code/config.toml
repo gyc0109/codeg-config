@@ -40,6 +40,11 @@ provider = "opencode-go"
 model = "deepseek-v4.1-flash"
 max_context_size = 1000000
 
+[models."ocg/deepseek-v4.1-flash-fast"]
+provider = "opencode-go"
+model = "deepseek-v4.1-flash-fast"
+max_context_size = 1000000
+
 [models."ocg/gemini-4-argon"]
 provider = "opencode-go"
 model = "gemini-4-argon"
@@ -105,9 +110,9 @@ provider = "opencode-go"
 model = "minimax-m3.1-flash"
 max_context_size = 262144
 
-[models."ocg/muse-ember-1.1-free"]
+[models."ocg/muse-ember-1.1"]
 provider = "opencode-go"
-model = "muse-ember-1.1-free"
+model = "muse-ember-1.1"
 max_context_size = 1048576
 
 [models."ocg/qwen3.7-plus"]
@@ -384,6 +389,11 @@ max_context_size = 256000
 provider = "commandcode"
 model = "stepfun/Step-5"
 max_context_size = 1000000
+
+[models."ccg/subquadratic/subq-savant-1.4:free"]
+provider = "commandcode"
+model = "subquadratic/subq-savant-1.4:free"
+max_context_size = 4194304
 
 [models."ccg/tencent/hy3-paid"]
 provider = "commandcode"

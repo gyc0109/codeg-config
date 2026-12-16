@@ -67,6 +67,26 @@
           }
         },
         {
+          "id": "deepseek-v4.1-flash-fast",
+          "name": "OCG DeepSeek V4.1 Flash 1214 Fast",
+          "provider": "ocg",
+          "baseUrl": "http://127.0.0.1:8899/v1",
+          "api": "openai-completions",
+          "reasoning": true,
+          "input": [
+            "text",
+            "image"
+          ],
+          "contextWindow": 1000000,
+          "maxTokens": 384000,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          }
+        },
+        {
           "id": "gemini-4-argon",
           "name": "OCG gemini-4-argon",
           "provider": "ocg",
@@ -327,8 +347,8 @@
           }
         },
         {
-          "id": "muse-ember-1.1-free",
-          "name": "OCG Muse Ember 1.1 Free",
+          "id": "muse-ember-1.1",
+          "name": "OCG Muse Ember 1.1",
           "provider": "ocg",
           "baseUrl": "http://127.0.0.1:8899/v1",
           "api": "openai-completions",
@@ -338,7 +358,7 @@
             "image"
           ],
           "contextWindow": 1048576,
-          "maxTokens": 131072,
+          "maxTokens": 270000,
           "cost": {
             "input": 0,
             "output": 0,
@@ -1446,6 +1466,26 @@
             "image"
           ],
           "contextWindow": 1000000,
+          "maxTokens": 131072,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          }
+        },
+        {
+          "id": "subquadratic/subq-savant-1.4:free",
+          "name": "CCG SubQ Savant 1.4",
+          "provider": "ccg",
+          "baseUrl": "https://api.commandcode.ai/provider/v1",
+          "api": "openai-completions",
+          "reasoning": true,
+          "input": [
+            "text",
+            "image"
+          ],
+          "contextWindow": 4194304,
           "maxTokens": 131072,
           "cost": {
             "input": 0,

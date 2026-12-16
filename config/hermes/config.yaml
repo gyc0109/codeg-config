@@ -12,6 +12,10 @@ custom_providers:
   base_url: http://127.0.0.1:8899/v1
   api_key: local
   model: deepseek-v4.1-flash
+- name: OCG DeepSeek V4.1 Flash 1214 Fast
+  base_url: http://127.0.0.1:8899/v1
+  api_key: local
+  model: deepseek-v4.1-flash-fast
 - name: OCG gemini-4-argon
   base_url: http://127.0.0.1:8899/v1
   api_key: local
@@ -64,10 +68,10 @@ custom_providers:
   base_url: http://127.0.0.1:8899/v1
   api_key: local
   model: minimax-m3.1-flash
-- name: OCG Muse Ember 1.1 Free
+- name: OCG Muse Ember 1.1
   base_url: http://127.0.0.1:8899/v1
   api_key: local
-  model: muse-ember-1.1-free
+  model: muse-ember-1.1
 - name: OCG Qwen3.7 Plus
   base_url: http://127.0.0.1:8899/v1
   api_key: local
@@ -288,6 +292,10 @@ custom_providers:
   base_url: https://api.commandcode.ai/provider/v1
   api_key: ${COMMANDCODE_API_KEY}
   model: stepfun/Step-5
+- name: CCG SubQ Savant 1.4
+  base_url: https://api.commandcode.ai/provider/v1
+  api_key: ${COMMANDCODE_API_KEY}
+  model: subquadratic/subq-savant-1.4:free
 - name: CCG Tencent Hy3
   base_url: https://api.commandcode.ai/provider/v1
   api_key: ${COMMANDCODE_API_KEY}

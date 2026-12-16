@@ -88,6 +88,12 @@
           "contextWindow": 1000000,
           "maxTokens": 384000
         },
+        "deepseek-v4.1-flash-fast": {
+          "name": "OCG DeepSeek V4.1 Flash 1214 Fast",
+          "id": "deepseek-v4.1-flash-fast",
+          "contextWindow": 1000000,
+          "maxTokens": 384000
+        },
         "gemini-4-argon": {
           "name": "OCG gemini-4-argon",
           "id": "gemini-4-argon",
@@ -166,11 +172,11 @@
           "contextWindow": 262144,
           "maxTokens": 131072
         },
-        "muse-ember-1.1-free": {
-          "name": "OCG Muse Ember 1.1 Free",
-          "id": "muse-ember-1.1-free",
+        "muse-ember-1.1": {
+          "name": "OCG Muse Ember 1.1",
+          "id": "muse-ember-1.1",
           "contextWindow": 1048576,
-          "maxTokens": 131072
+          "maxTokens": 270000
         },
         "qwen3.7-plus": {
           "name": "OCG Qwen3.7 Plus",
@@ -510,6 +516,12 @@
           "name": "CCG Step 5",
           "id": "stepfun/Step-5",
           "contextWindow": 1000000,
+          "maxTokens": 131072
+        },
+        "subquadratic/subq-savant-1.4:free": {
+          "name": "CCG SubQ Savant 1.4",
+          "id": "subquadratic/subq-savant-1.4:free",
+          "contextWindow": 4194304,
           "maxTokens": 131072
         },
         "tencent/hy3-paid": {
