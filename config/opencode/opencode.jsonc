@@ -404,21 +404,9 @@
           "contextWindow": 1048576,
           "maxTokens": 131072
         },
-        "meta/muse-spark-1.2-contributor": {
-          "name": "CCG Muse Spark 1.2 Contributor",
-          "id": "meta/muse-spark-1.2-contributor",
-          "contextWindow": 1048576,
-          "maxTokens": 131072
-        },
         "meta/muse-spark-1.3": {
           "name": "CCG Muse Spark 1.3",
           "id": "meta/muse-spark-1.3",
-          "contextWindow": 1048576,
-          "maxTokens": 131072
-        },
-        "meta/muse-spark-1.3-contributor": {
-          "name": "CCG Muse Spark 1.3 Contributor",
-          "id": "meta/muse-spark-1.3-contributor",
           "contextWindow": 1048576,
           "maxTokens": 131072
         },
@@ -516,12 +504,6 @@
           "name": "CCG Step 5",
           "id": "stepfun/Step-5",
           "contextWindow": 1000000,
-          "maxTokens": 131072
-        },
-        "subquadratic/subq-savant-1.4:free": {
-          "name": "CCG SubQ Savant 1.4",
-          "id": "subquadratic/subq-savant-1.4:free",
-          "contextWindow": 4194304,
           "maxTokens": 131072
         },
         "tencent/hy3-paid": {

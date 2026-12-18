@@ -56,9 +56,7 @@
         "ccg/meituan/LongCat-2.0": {},
         "ccg/meta/muse-ember-1.1": {},
         "ccg/meta/muse-spark-1.2": {},
-        "ccg/meta/muse-spark-1.2-contributor": {},
         "ccg/meta/muse-spark-1.3": {},
-        "ccg/meta/muse-spark-1.3-contributor": {},
         "ccg/meta/muse-spark-open": {},
         "ccg/minimax/minimax-m3.1-flash": {},
         "ccg/mistral/mistral-large-4": {},
@@ -75,7 +73,6 @@
         "ccg/stealth/glyph-cluster:free": {},
         "ccg/stepfun/Step-3.7-Flash": {},
         "ccg/stepfun/Step-5": {},
-        "ccg/subquadratic/subq-savant-1.4:free": {},
         "ccg/tencent/hy3-paid": {},
         "ccg/tencent/hy4-flash": {},
         "ccg/tencent/hy4-preview": {},
@@ -165,9 +162,7 @@
           "ccg/meituan/LongCat-2.0",
           "ccg/meta/muse-ember-1.1",
           "ccg/meta/muse-spark-1.2",
-          "ccg/meta/muse-spark-1.2-contributor",
           "ccg/meta/muse-spark-1.3",
-          "ccg/meta/muse-spark-1.3-contributor",
           "ccg/meta/muse-spark-open",
           "ccg/minimax/minimax-m3.1-flash",
           "ccg/mistral/mistral-large-4",
@@ -184,7 +179,6 @@
           "ccg/stealth/glyph-cluster:free",
           "ccg/stepfun/Step-3.7-Flash",
           "ccg/stepfun/Step-5",
-          "ccg/subquadratic/subq-savant-1.4:free",
           "ccg/tencent/hy3-paid",
           "ccg/tencent/hy4-flash",
           "ccg/tencent/hy4-preview",
@@ -929,32 +923,8 @@
             "maxTokens": 131072
           },
           {
-            "id": "meta/muse-spark-1.2-contributor",
-            "name": "CCG Muse Spark 1.2 Contributor",
-            "api": "openai-completions",
-            "reasoning": true,
-            "input": [
-              "text",
-              "image"
-            ],
-            "contextWindow": 1048576,
-            "maxTokens": 131072
-          },
-          {
             "id": "meta/muse-spark-1.3",
             "name": "CCG Muse Spark 1.3",
-            "api": "openai-completions",
-            "reasoning": true,
-            "input": [
-              "text",
-              "image"
-            ],
-            "contextWindow": 1048576,
-            "maxTokens": 131072
-          },
-          {
-            "id": "meta/muse-spark-1.3-contributor",
-            "name": "CCG Muse Spark 1.3 Contributor",
             "api": "openai-completions",
             "reasoning": true,
             "input": [
@@ -1154,18 +1124,6 @@
               "image"
             ],
             "contextWindow": 1000000,
-            "maxTokens": 131072
-          },
-          {
-            "id": "subquadratic/subq-savant-1.4:free",
-            "name": "CCG SubQ Savant 1.4",
-            "api": "openai-completions",
-            "reasoning": true,
-            "input": [
-              "text",
-              "image"
-            ],
-            "contextWindow": 4194304,
             "maxTokens": 131072
           },
           {

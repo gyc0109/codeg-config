@@ -216,18 +216,10 @@ custom_providers:
   base_url: https://api.commandcode.ai/provider/v1
   api_key: ${COMMANDCODE_API_KEY}
   model: meta/muse-spark-1.2
-- name: CCG Muse Spark 1.2 Contributor
-  base_url: https://api.commandcode.ai/provider/v1
-  api_key: ${COMMANDCODE_API_KEY}
-  model: meta/muse-spark-1.2-contributor
 - name: CCG Muse Spark 1.3
   base_url: https://api.commandcode.ai/provider/v1
   api_key: ${COMMANDCODE_API_KEY}
   model: meta/muse-spark-1.3
-- name: CCG Muse Spark 1.3 Contributor
-  base_url: https://api.commandcode.ai/provider/v1
-  api_key: ${COMMANDCODE_API_KEY}
-  model: meta/muse-spark-1.3-contributor
 - name: CCG Muse Spark Open
   base_url: https://api.commandcode.ai/provider/v1
   api_key: ${COMMANDCODE_API_KEY}
@@ -292,10 +284,6 @@ custom_providers:
   base_url: https://api.commandcode.ai/provider/v1
   api_key: ${COMMANDCODE_API_KEY}
   model: stepfun/Step-5
-- name: CCG SubQ Savant 1.4
-  base_url: https://api.commandcode.ai/provider/v1
-  api_key: ${COMMANDCODE_API_KEY}
-  model: subquadratic/subq-savant-1.4:free
 - name: CCG Tencent Hy3
   base_url: https://api.commandcode.ai/provider/v1
   api_key: ${COMMANDCODE_API_KEY}
